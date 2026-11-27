@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>2027 信州雪國獨旅手冊（最終版）｜劉建欣</title>
+<style>
+  :root {
+    --bg: #f3f5f8;
+    --surface: #ffffff;
+    --surface-2: #edf1f7;
+    --text: #161d29;
+    --text-muted: #525e70;
+    --border: #dde3ec;
+    --accent: #1d4e89;
+    --accent-soft: #e6effa;
+    --amber: #b45309;
+    --amber-soft: #fef3c7;
+    --danger: #b91c1c;
+    --danger-soft: #fee2e2;
+    --ok: #15803d;
+    --ok-soft: #dcfce7;
+    --nav-bg: rgba(255, 255, 255, 0.96);
+    --shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+  }
+  [data-theme="dark"] {
+    --bg: #0c111a;
+    --surface: #151d2b;
+    --surface-2: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #283548;
+    --accent: #60a5fa;
+    --accent-soft: rgba(96, 165, 250, 0.14);
+    --amber: #fbbf24;
+    --amber-soft: rgba(251, 191, 36, 0.14);
+    --danger: #f87171;
+    --danger-soft: rgba(248, 113, 113, 0.14);
+    --ok: #4ade80;
+    --ok-soft: rgba(74, 222, 128, 0.14);
+    --nav-bg: rgba(21, 29, 43, 0.96);
+    --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+  }
+
+  html {
+    font-size: 16px;
+    transition: font-size 0.12s ease;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Hiragino Sans", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 1rem;
+    line-height: 1.58;
+    padding-bottom: calc(5.2rem + env(safe-area-inset-bottom));
+  }
+
+  /* Sticky Header + Font Size Bar */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--nav-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 14px 8px;
+  }
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand-title {
+    font-size: 1.06rem;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    margin-top: 1px;
+  }
+  .theme-btn {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* Font Control Toolbar */
+  .font-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px solid var(--border);
+  }
+  .font-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+  .font-btns {
+    display: flex;
+    gap: 5px;
+    flex: 1;
+    justify-content: flex-end;
+  }
+  .font-pill {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 4px 10px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    min-width: 44px;
+    text-align: center;
+  }
+  .font-pill.active {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+  [data-theme="dark"] .font-pill.active {
+    color: #0b1220;
+  }
+
+  /* Layout */
+  main {
+    max-width: 740px;
+    margin: 0 auto;
+    padding: 14px 14px 20px;
+  }
+  .tab-panel { display: none; animation: fadeIn 0.16s ease; }
+  .tab-panel.active { display: block; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* Cards */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1rem;
+    margin-bottom: 12px;
+    box-shadow: var(--shadow);
+  }
+  .card-title {
+    font-size: 1.05rem;
+    font-weight: 800;
+    margin: 0 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .section-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    color: var(--text-muted);
+    margin: 18px 4px 8px;
+  }
+
+  /* Badges & Pills */
+  .badge {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    white-space: nowrap;
+  }
+  .badge.amber { background: var(--amber-soft); color: var(--amber); }
+  .badge.danger { background: var(--danger-soft); color: var(--danger); }
+  .badge.ok { background: var(--ok-soft); color: var(--ok); }
+
+  /* Flight Box */
+  .flight-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .flight-leg {
+    background: var(--surface-2);
+    border-radius: 10px;
+    padding: 12px;
+  }
+  .flight-route {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-weight: 800;
+    font-size: 1.15rem;
+    margin: 4px 0;
+  }
+  .flight-meta {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+  }
+  .code-pill {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: var(--accent);
+    color: #fff;
+    padding: 3px 9px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+  }
+  [data-theme="dark"] .code-pill { color: #0b1220; font-weight: 800; }
+
+  /* Info Text inside cards */
+  .info-block {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+  }
+  .info-block div {
+    margin-bottom: 3px;
+  }
+
+  /* Buttons */
+  .btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    font-size: 0.86rem;
+    font-weight: 700;
+    text-decoration: none;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    cursor: pointer;
+    flex: 1 1 auto;
+    min-width: 96px;
+  }
+  .btn.primary {
+    background: var(--accent);
+    color: #ffffff;
+    border-color: var(--accent);
+  }
+  [data-theme="dark"] .btn.primary { color: #0b1220; }
+
+  /* Video Embed & Collapsible */
+  .video-fold {
+    margin-top: 10px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 9px 11px;
+  }
+  .video-fold summary {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--accent);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .video-fold summary::-webkit-details-marker { display: none; }
+  .video-fold summary::after {
+    content: "▾";
+    font-size: 0.9rem;
+    transition: transform 0.16s ease;
+    flex-shrink: 0;
+  }
+  .video-fold[open] summary::after {
+    transform: rotate(180deg);
+  }
+  .video-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-top: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #000;
+    border: 1px solid var(--border);
+  }
+  .video-wrap.vertical {
+    aspect-ratio: 9 / 16;
+    max-width: 320px;
+    margin-inline: auto;
+  }
+  .video-wrap iframe,
+  .video-wrap video {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+    object-fit: cover;
+  }
+  .video-caption {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 7px;
+  }
+
+  /* Day Selector */
+  .day-pills {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding: 2px 0 10px;
+    margin-bottom: 6px;
+    scrollbar-width: none;
+  }
+  .day-pills::-webkit-scrollbar { display: none; }
+  .day-pill {
+    flex: 0 0 auto;
+    padding: 7px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 0.86rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .day-pill.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  [data-theme="dark"] .day-pill.active { color: #0b1220; }
+
+  /* Timeline */
+  .day-content { display: none; }
+  .day-content.active { display: block; }
+  .tl-item {
+    position: relative;
+    padding-left: 18px;
+    padding-bottom: 16px;
+    border-left: 2px solid var(--border);
+    margin-left: 6px;
+  }
+  .tl-item:last-child { border-left-color: transparent; padding-bottom: 4px; }
+  .tl-dot {
+    position: absolute;
+    left: -7px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 2px solid var(--surface);
+  }
+  .tl-time {
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: var(--accent);
+    margin-bottom: 2px;
+  }
+  .tl-title {
+    font-size: 0.98rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+  .tl-desc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin: 0;
+  }
+  .note-box {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border-radius: 9px;
+    font-size: 0.86rem;
+    background: var(--amber-soft);
+    color: var(--amber);
+    font-weight: 600;
+  }
+  .ok-box {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border-radius: 9px;
+    font-size: 0.86rem;
+    background: var(--ok-soft);
+    color: var(--ok);
+    font-weight: 600;
+  }
+  .planb-box {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    background: var(--surface-2);
+    border-left: 3px solid var(--accent);
+  }
+
+  /* Flashcards */
+  .fc-filter {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    scrollbar-width: none;
+  }
+  .fc-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 10px;
+    box-shadow: var(--shadow);
+    cursor: pointer;
+    transition: transform 0.1s ease;
+  }
+  .fc-card:active { transform: scale(0.985); }
+  .fc-title-text {
+    font-size: 0.96rem;
+  }
+  .fc-when {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 3px;
+  }
+  .fc-jp-preview {
+    font-size: 1.02rem;
+    font-weight: 700;
+    margin: 8px 0 4px;
+    line-height: 1.55;
+  }
+  .fc-zh {
+    font-size: 0.86rem;
+    color: var(--text-muted);
+  }
+  .fc-speak {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--border);
+    font-size: 0.84rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  /* Checklist */
+  .chk-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+  }
+  .chk-item:last-child { border-bottom: none; }
+  .chk-item input {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-top: 3px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+  }
+  .chk-text { font-size: 0.92rem; }
+  .chk-item.done .chk-text {
+    text-decoration: line-through;
+    color: var(--text-muted);
+  }
+
+  /* Food Card */
+  .food-meta {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    margin: 4px 0 8px;
+  }
+
+  /* Prep List */
+  .prep-list {
+    margin: 0;
+    padding-left: 1.2rem;
+    font-size: 0.9rem;
+    color: var(--text);
+  }
+  .prep-list li {
+    margin-bottom: 9px;
+  }
+
+  /* Bottom Nav */
+  nav.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    background: var(--nav-bg);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding: 6px 4px calc(8px + env(safe-area-inset-bottom));
+  }
+  .nav-btn {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 2px;
+    cursor: pointer;
+  }
+  .nav-btn .ico { font-size: 20px; line-height: 1; }
+  .nav-btn.active { color: var(--accent); }
+
+  /* Fullscreen Modal (Flashcard / Taxi Address) */
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: #0b1120;
+    color: #ffffff;
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: calc(18px + env(safe-area-inset-top)) 18px calc(22px + env(safe-area-inset-bottom));
+    overflow-y: auto;
+  }
+  .modal-overlay.open { display: flex; }
+  .modal-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .modal-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .modal-size-btn {
+    background: rgba(255,255,255,0.16);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.28);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .modal-close {
+    background: rgba(255,255,255,0.22);
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    padding: 9px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .modal-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 16px 0;
+  }
+  .modal-jp {
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1.5;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+    word-break: break-word;
+  }
+  .modal-zh {
+    font-size: 1.05rem;
+    color: #cbd5e1;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+  }
+  .modal-speak {
+    margin-top: 14px;
+    background: rgba(96, 165, 250, 0.16);
+    border: 1px solid rgba(96, 165, 250, 0.35);
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-size: 0.98rem;
+    color: #93c5fd;
+  }
+  .small-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+  }
+  .small-table th, .small-table td {
+    border-bottom: 1px solid var(--border);
+    padding: 8px 6px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .small-table th { color: var(--text-muted); font-weight: 700; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <div>
+      <div class="brand-title">2027 信州雪國獨旅手冊</div>
+      <div class="brand-sub">劉建欣｜2/7(日)–2/11(四) 5天4夜最終版</div>
+    </div>
+    <button class="theme-btn" id="themeToggle" onclick="toggleTheme()">🌙 夜間模式</button>
+  </div>
+  <div class="font-bar">
+    <span class="font-label">字體大小：</span>
+    <div class="font-btns" id="fontBtns">
+      <button class="font-pill" data-size="14.5" onclick="setFontSize(14.5, this)">小</button>
+      <button class="font-pill active" data-size="16" onclick="setFontSize(16, this)">標準</button>
+      <button class="font-pill" data-size="18.5" onclick="setFontSize(18.5, this)">大</button>
+      <button class="font-pill" data-size="21" onclick="setFontSize(21, this)">特大</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ==================== TAB 1: 總覽 ==================== -->
+  <section id="tab-overview" class="tab-panel active">
+    <div class="card">
+      <div class="card-title">
+        <span>✈️ 星宇航空直飛班機</span>
+        <span class="code-pill">DSIAEO</span>
+      </div>
+      <div class="flight-grid">
+        <div class="flight-leg">
+          <div class="flight-meta">去程｜2027/02/07（日）STARLUX JX314</div>
+          <div class="flight-route">
+            <span>RMQ 09:15</span>
+            <span style="font-size:0.84rem;color:var(--text-muted)">3h10m →</span>
+            <span>NRT 13:25</span>
+          </div>
+          <div class="flight-meta">臺中國際機場 2 航廈 → 成田國際機場 2 航廈</div>
+        </div>
+        <div class="flight-leg">
+          <div class="flight-meta">回程｜2027/02/11（四）STARLUX JX315</div>
+          <div class="flight-route">
+            <span>NRT 14:25</span>
+            <span style="font-size:0.84rem;color:var(--text-muted)">4h30m →</span>
+            <span>RMQ 17:55</span>
+          </div>
+          <div class="flight-meta">成田國際機場 2 航廈 → 臺中國際機場 2 航廈</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-label">🏨 住宿總表（一鍵導航／撥號／給司機看）</div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>Dormy Inn 長野善光之湯</span>
+        <span class="badge">Day 1 &amp; Day 3</span>
+      </div>
+      <div class="info-block">
+        <div><strong>入住：</strong>2/7(日) 15:00 &amp; 2/9(二) 15:00</div>
+        <div><strong>日文：</strong>天然温泉 善光の湯 ドーミーイン長野</div>
+        <div><strong>地址：</strong>〒380-0826 長野県長野市北石堂町1373-1</div>
+        <div style="margin-top:4px;color:var(--amber);font-weight:700">無料取消：2/7單至 2/4 23:59｜2/9單至 2/6 23:59</div>
+      </div>
+      <div class="btn-row">
+        <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=Dormy+Inn+Nagano+Zenkounoyu" target="_blank">📍 導航</a>
+        <a class="btn" href="tel:+81262915489">📞 撥號</a>
+        <button class="btn" onclick="openModal('計程車出示｜長野飯店','天然温泉 善光の湯 ドーミーイン長野\n〒380-0826\n長野県長野市北石堂町1373-1\nTEL: 026-291-5489','Dormy Inn 長野善光之湯天然溫泉飯店（請帶我到這裡）','ここへお願いします。(Koko e onegaishimasu.)')">🚕 放大地址</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>澀飯店 (Shibu Hotel)</span>
+        <span class="badge amber">Day 2</span>
+      </div>
+      <div class="info-block">
+        <div><strong>入住：</strong>2/8(一) 15:00（已改期重訂完成）</div>
+        <div><strong>日文：</strong>信州渋温泉 渋ホテル</div>
+        <div><strong>地址：</strong>〒381-0401 長野県下高井郡山ノ内町平穏2173</div>
+        <div style="margin-top:4px;color:var(--ok);font-weight:700">✓ 已重訂 2/8 入住；行前確認餐食方案與湯田中站接駁車</div>
+      </div>
+      <div class="btn-row">
+        <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=Shibu+Hotel+Yamanouchi+Nagano" target="_blank">📍 導航</a>
+        <a class="btn" href="tel:+81269332551">📞 撥號接駁</a>
+        <button class="btn" onclick="openModal('計程車出示｜澀溫泉','信州渋温泉 渋ホテル\n〒381-0401\n長野県下高井郡山ノ内町平穏2173\nTEL: 0269-33-2551','信州澀溫泉 澀飯店（請帶我到這裡）','ここへお願いします。(Koko e onegaishimasu.)')">🚕 放大地址</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>東京押上京成里士滿飯店</span>
+        <span class="badge ok">Day 4</span>
+      </div>
+      <div class="info-block">
+        <div><strong>入住：</strong>2/10(三) 14:00｜樓下即超市與押上站 B3 口</div>
+        <div><strong>日文：</strong>京成リッチモンドホテル東京押上</div>
+        <div><strong>地址：</strong>〒131-0045 東京都墨田区押上1-8-23</div>
+        <div style="margin-top:4px;color:var(--amber);font-weight:700">無料取消：2/9 23:59 前</div>
+      </div>
+      <div class="btn-row">
+        <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=Keisei+Richmond+Hotel+Tokyo+Oshiage" target="_blank">📍 導航</a>
+        <a class="btn" href="tel:+81366585991">📞 撥號</a>
+        <button class="btn" onclick="openModal('計程車出示｜東京押上','京成リッチモンドホテル東京押上\n〒131-0045\n東京都墨田区押上1-8-23\nTEL: 03-6658-5991','東京押上京成里士滿飯店（請帶我到這裡）','ここへお願いします。(Koko e onegaishimasu.)')">🚕 放大地址</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>🧳 零宅急便動線 ＆ 現場購票策略</span></div>
+      <table class="small-table">
+        <tr><th>日期</th><th>大行李處理</th></tr>
+        <tr><td><strong>Day 1</strong></td><td>隨身帶至 Dormy Inn 長野</td></tr>
+        <tr><td><strong>Day 2</strong></td><td><strong>免費跨夜寄放 Dormy Inn 櫃檯</strong>，背輕裝過夜包（走戶隱時先放長野站置物櫃）</td></tr>
+        <tr><td><strong>Day 3</strong></td><td>中午回 Dormy Inn 放過夜包並確認大行李，兩手空空去松本</td></tr>
+        <tr><td><strong>Day 4–5</strong></td><td>逛善光寺後領行李搭新幹線直達東京押上 → 隔日直達成田</td></tr>
+      </table>
+      <div class="ok-box">🚄 <strong>新幹線現場買票最彈性：</strong>1 人獨旅極好補位，抵達<strong>成田二航 B1 或上野站「黑色指定席售票機」</strong>（有繁體中文、支援刷卡/Apple Pay）現場購票即可，不怕入境延誤。「光輝號 Kagayaki」為全車指定席，「白鷹號 Hakutaka / 淺間號 Asama」皆有自由席保底；車廂前後端與頭頂架皆可放大型行李，免額外預約行李席。</div>
+      <div class="note-box">💰 票券結論：全程單買車票約 ¥21,000–¥25,000，不需買新制 JR EAST PASS (¥35,000)，直接省下超過 ¥10,000。</div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 2: 行程 ==================== -->
+  <section id="tab-itinerary" class="tab-panel">
+    <div class="day-pills">
+      <button class="day-pill active" onclick="selectDay(1, this)">Day 1｜2/7</button>
+      <button class="day-pill" onclick="selectDay(2, this)">Day 2｜2/8</button>
+      <button class="day-pill" onclick="selectDay(3, this)">Day 3｜2/9</button>
+      <button class="day-pill" onclick="selectDay(4, this)">Day 4｜2/10</button>
+      <button class="day-pill" onclick="selectDay(5, this)">Day 5｜2/11</button>
+    </div>
+
+    <!-- DAY 1 -->
+    <div id="day-1" class="day-content active">
+      <div class="card">
+        <div class="card-title"><span>Day 1｜台中直飛 → 北陸新幹線直奔長野</span><span class="badge">輕鬆移動</span></div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">09:15 – 13:25</div>
+          <div class="tl-title">星宇航空 JX314 飛抵東京成田 T2</div>
+          <p class="tl-desc">訂位代號 DSIAEO。入境後至成田二航 B1 購買京成 Skyliner 車票（約每 20–40 分一班，41 分抵達京成上野），並可順便在 JR 黑色指定席售票機現場買好「上野 → 長野」新幹線車票。</p>
+          <details class="video-fold">
+            <summary>🎬 展開教學影片：成田機場 Skyliner 購票劃位＆JR 櫃檯動線</summary>
+            <div class="video-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/yPYYALR8mXg"
+                title="成田機場到東京交通：Skyliner 購票劃位與 JR 取票地點教學"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="video-caption">來源：YouTube（2A夫妻｜成田機場 Skyliner 購票劃位教學）</div>
+            <div class="btn-row">
+              <a class="btn" href="https://www.youtube.com/watch?v=yPYYALR8mXg" target="_blank" rel="noopener">▶ 在 YouTube 開啟</a>
+            </div>
+          </details>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">14:30 – 18:00</div>
+          <div class="tl-title">上野轉乘北陸新幹線 → JR 長野站</div>
+          <p class="tl-desc">新幹線車程約 80–90 分（每小時 2–3 班，單程合計約 ¥10,800）。若「光輝號」指定席客滿，改搭「白鷹號」或「淺間號」自由席一樣直達。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">18:30 – 21:30</div>
+          <div class="tl-title">車站晚餐 → 入住 Dormy Inn 長野</div>
+          <p class="tl-desc">直接在車站 3F 吃「草笛」核桃醬蕎麥麵或「明治亭」豬排丼，步行入住飯店泡頂樓天然溫泉、吃免費夜鳴拉麵早點休息。</p>
+          <div class="btn-row">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=草笛+MIDORI長野店" target="_blank">📍 草笛蕎麥麵</a>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Dormy+Inn+Nagano+Zenkounoyu" target="_blank">📍 飯店導航</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 2 -->
+    <div id="day-2" class="day-content">
+      <div class="card">
+        <div class="card-title"><span>Day 2｜戶隱巨杉雪道 → 澀溫泉泡湯</span><span class="badge amber">先苦後甘</span></div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">08:00 – 08:25</div>
+          <div class="tl-title">跨夜寄放大行李 ＋ 過夜包放車站置物櫃</div>
+          <p class="tl-desc">退房時出示「字卡 #3」將大行李免費寄放 Dormy Inn（告知 2/9 回來住），輕裝過夜包暫放長野站置物櫃。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">08:30 / 09:30（最晚 11:00）</div>
+          <div class="tl-title">Alpico 觀光特急 → 戶隱奧社入口</div>
+          <p class="tl-desc">善光寺口 7 號站牌上車（車程約 1 小時，約 ¥1,900）。<strong>此路線務必提前 1 個月線上預約！</strong>冬季 11:50 後班次不進奧社入口。</p>
+          <div class="btn-row">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=長野駅+善光寺口+バス乗り場" target="_blank">📍 善光寺口站牌</a>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=戸隠神社+奥社入口" target="_blank">📍 奧社入口</a>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">10:00 – 13:30</div>
+          <div class="tl-title">踩雪走隨神門 → 戶隱中社參拜＆午餐</div>
+          <p class="tl-desc">奧社冬季閉殿，由入口步行約 1 公里至「隨神門」（往返約 1.5 小時）。搭巴士往下坐 1 站至「戶隱中社」領冬季御朱印，吃「うずら家」或「岩戸屋」熱蕎麥麵。</p>
+          <div class="btn-row">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=戸隠神社+随神門" target="_blank">📍 隨神門</a>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=戸隠神社+中社" target="_blank">📍 戶隱中社</a>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">14:30 – 16:00</div>
+          <div class="tl-title">回長野領包 → 長野電鐵特急至湯田中 → 澀飯店</div>
+          <p class="tl-desc">下山回長野取過夜包，現場購買長野電鐵特急（約 45 分）至湯田中站，聯繫澀飯店接駁車（+81269332551）。晚上穿浴衣巡禮老街外湯。</p>
+          <div class="btn-row">
+            <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=Shibu+Hotel+Yamanouchi" target="_blank">📍 澀飯店</a>
+            <a class="btn" href="tel:+81269332551">📞 叫接駁車</a>
+          </div>
+        </div>
+        <div class="planb-box">
+          <strong>❄️ 暴雪封路 Plan B：</strong>若戶隱大雪停駛，改逛「長野縣立美術館（東山魁夷館）」＋「西之門よし乃酒造」，午後提早進澀溫泉泡湯。
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 3 -->
+    <div id="day-3" class="day-content">
+      <div class="card">
+        <div class="card-title"><span>Day 3｜雪猴秘境 → 松本城日夜雙景</span><span class="badge danger">精實充實日</span></div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">08:30 – 11:30</div>
+          <div class="tl-title">地獄谷野猿公苑（09:00 開園搶晨光）</div>
+          <p class="tl-desc">早餐後退房，搭車至入口步行 30–40 分鐘積雪林道。<strong>須提前線上預約冬季時段門票</strong>，建議入口租簡易冰爪（出示字卡 #8）。</p>
+          <div class="btn-row">
+            <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=地獄谷野猿公苑" target="_blank">📍 野猿公苑</a>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">11:45 – 13:30</div>
+          <div class="tl-title">返回長野站 → 過夜包先放 Dormy Inn</div>
+          <p class="tl-desc">搭直達急行巴士（約 45 分至長野東口）或回湯田中轉長野電鐵，先回 Dormy Inn 寄放過夜包並確認大行李。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">14:00 – 14:52</div>
+          <div class="tl-title">JR 特急信濃號南下松本（現場購票）</div>
+          <p class="tl-desc">約每小時整點發車，現場售票機買票即可，車程 50 分鐘（單程特急約 ¥2,900；若搭普通車約 70 分、僅 ¥1,170）。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">15:10 – 19:15</div>
+          <div class="tl-title">松本城登城 → 咖啡館避寒 → 18:00 冬季光雕點燈</div>
+          <p class="tl-desc">把握 16:30 最後入場登天守閣（木地板極冷穿厚襪）。16:30–17:45 至「珈琲まるも」暖身兼幫電池回溫。18:00 拍冬季光雕投影秀（推薦內護城河西南側拍完整倒影）。</p>
+          <div class="btn-row">
+            <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=松本城" target="_blank">📍 松本城</a>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=珈琲まるも+松本" target="_blank">📍 珈琲まるも</a>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">19:30 – 21:00</div>
+          <div class="tl-title">山賊燒晚餐 → 返回長野續住 Dormy Inn</div>
+          <p class="tl-desc">松本站大樓 4F 吃山賊燒後現場買票搭車回長野，或回長野站旁吃「みそ家」信州味噌拉麵。回館泡湯＋夜鳴拉麵收尾。</p>
+        </div>
+        <div class="planb-box">
+          <strong>❄️ 體力調整 Plan B：</strong>若上午拍完雪猴覺得折返松本太累，直接在長野電鐵「小布施站」下車（車程 30 分）逛北齋館、吃栗子甜點、喝古民家咖啡，傍晚輕鬆回長野泡湯。
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 4 -->
+    <div id="day-4" class="day-content">
+      <div class="card">
+        <div class="card-title"><span>Day 4｜善光寺晨光 → 新幹線回東京押上</span><span class="badge ok">從容收心</span></div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">07:00 – 11:00</div>
+          <div class="tl-title">善光寺參拜 ＋ 仲見世通慢走</div>
+          <p class="tl-desc">早起可參加約 07:00 冬季晨間法會（お朝事），或睡飽吃早餐再輕鬆逛。沿途吃熱呼呼信州烤餅，推薦在「橫町カフェ（八幡屋礒五郎）」喝熱飲休息。</p>
+          <div class="btn-row">
+            <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=善光寺+長野" target="_blank">📍 善光寺</a>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=横町カフェ+八幡屋礒五郎" target="_blank">📍 橫町咖啡</a>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">12:30 – 15:30</div>
+          <div class="tl-title">領行李退房 → 北陸新幹線直達東京 → 押上入住</div>
+          <p class="tl-desc">於長野站售票機現場買票搭北陸新幹線至上野（約 1.5 小時），轉銀座線至淺草再轉淺草線至押上。下午從容入住東京押上京成里士滿飯店。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">17:00 – 21:00</div>
+          <div class="tl-title">東京晴空塔＆Solamachi 晚餐採買</div>
+          <p class="tl-desc">6F–7F 推薦獨食「トリトン迴轉壽司」或「利久牛舌」，順路在商場一次買齊伴手禮。</p>
+          <div class="btn-row">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=東京ソラマチ" target="_blank">📍 晴空街道</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DAY 5 -->
+    <div id="day-5" class="day-content">
+      <div class="card">
+        <div class="card-title"><span>Day 5｜淺草下町晨步 → 直達成田返台</span><span class="badge ok">輕鬆返程</span></div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">07:30 – 09:30</div>
+          <div class="tl-title">跨過隅田川散步至清晨淺草寺</div>
+          <p class="tl-desc">步行約 20 分鐘避開觀光團人潮，感受下町冷空氣。08:00 後可去「FUGLEN ASAKUSA」喝杯手沖咖啡再走回飯店。</p>
+          <div class="btn-row">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=浅草寺" target="_blank">📍 淺草寺</a>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=FUGLEN+ASAKUSA" target="_blank">📍 FUGLEN</a>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">11:00 – 12:00</div>
+          <div class="tl-title">押上站直達「京成成田 Skyaccess 特急」</div>
+          <p class="tl-desc">免預訂，直接刷 iPhone Suica 感應進站，免轉車約 50–55 分鐘直達成田國際機場 2 航廈（約 ¥1,200，保險前班約 10:20）。進站前請出示「字卡 #12」向站務員確認月台。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">14:25 – 17:55</div>
+          <div class="tl-title">星宇航空 JX315 返抵臺中國際機場 T2</div>
+          <p class="tl-desc">愉快完成 5 天 4 夜信州雪國獨旅！</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 3: 美食 ==================== -->
+  <section id="tab-food" class="tab-panel">
+    <div class="section-label">🍜 長野站＆善光寺周邊（Day 1 / 3 / 4）</div>
+    <div class="card">
+      <div class="card-title"><span>草笛 MIDORI 長野店</span><span class="badge">蕎麥麵</span></div>
+      <div class="food-meta">長野站大樓 3F｜獨食友善、空間大｜營業至約 21:00–22:00<br>必點：くるみ蕎麦（核桃醬蕎麥麵）</div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=草笛+MIDORI長野店" target="_blank">📍 Google Maps 導航</a>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>みそ家 (Misoya)</span><span class="badge amber">全吧台・深夜</span></div>
+      <div class="food-meta">長野站善光寺口步行 2 分｜超人氣信州味噌拉麵，Day 3 看完松本點燈回來暖胃首選。</div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=みそ家+長野" target="_blank">📍 Google Maps 導航</a>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>明治亭 長野站店</span><span class="badge">吧台座</span></div>
+      <div class="food-meta">長野站大樓 3F｜信州名物醬汁豬排丼，出餐快、份量足。</div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=明治亭+長野駅店" target="_blank">📍 Google Maps 導航</a>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>橫町カフェ（八幡屋礒五郎）</span><span class="badge ok">避寒咖啡</span></div>
+      <div class="food-meta">善光寺大門旁｜百年七味粉老店直營，Day 4 參拜完暖身喝熱飲。</div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=横町カフェ+八幡屋礒五郎" target="_blank">📍 Google Maps 導航</a>
+    </div>
+
+    <div class="section-label">🏔️ 戶隱中社（Day 2 午餐）</div>
+    <div class="card">
+      <div class="card-title"><span>うずら家 / 備案：岩戸屋</span><span class="badge">戶隱蕎麥</span></div>
+      <div class="food-meta">うずら家為第一名店；若中午排隊過長怕趕不上下山巴士，直接轉往鳥居正對面的「岩戸屋」（翻桌快、距站牌 1 分鐘）。</div>
+      <div class="btn-row">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=うずら家+戸隠" target="_blank">📍 うずら家</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=岩戸屋+戸隠" target="_blank">📍 岩戸屋</a>
+      </div>
+    </div>
+
+    <div class="section-label">🏯 松本城周邊（Day 3 下午～晚）</div>
+    <div class="card">
+      <div class="card-title"><span>珈琲まるも (Coffee Marumo)</span><span class="badge ok">避寒咖啡</span></div>
+      <div class="food-meta">女鳥羽川旁｜松本民藝家具老屋咖啡館，16:30 逛完天守閣後坐著等 18:00 點燈兼讓相機電池回溫。</div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=珈琲まるも+松本" target="_blank">📍 Google Maps 導航</a>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>松本からあげセンター（山賊燒）</span><span class="badge">吧台座</span></div>
+      <div class="food-meta">松本站大樓 MIDORI 4F｜蒜香酥炸雞腿排「信州山賊燒」，點燈前後用餐且方便進站搭車。</div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=松本からあげセンター+MIDORI松本" target="_blank">📍 Google Maps 導航</a>
+    </div>
+
+    <div class="section-label">🗼 東京押上＆淺草（Day 4 晚 / Day 5 早）</div>
+    <div class="card">
+      <div class="card-title"><span>晴空街道 Solamachi 6F–7F</span><span class="badge">吧台獨食</span></div>
+      <div class="food-meta">推薦：回転寿しトリトン（北海道迴轉壽司）或 利久牛舌。</div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=回転寿しトリトン+東京ソラマチ" target="_blank">📍 導航至 Solamachi</a>
+    </div>
+    <div class="card">
+      <div class="card-title"><span>FUGLEN ASAKUSA</span><span class="badge ok">08:00營業</span></div>
+      <div class="food-meta">淺草寺西側｜北歐淺焙手沖咖啡，Day 5 清晨散步完暖手首選。</div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=FUGLEN+ASAKUSA" target="_blank">📍 Google Maps 導航</a>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 4: 旅遊字卡 ==================== -->
+  <section id="tab-cards" class="tab-panel">
+    <div class="note-box" style="margin-top:0;margin-bottom:12px;">👆 點擊任一張字卡，立即開啟「全螢幕高對比大字模式」直接秀給店員或司機看（全螢幕內亦可單獨再放大字體）！</div>
+    <div class="fc-filter" id="fcFilter">
+      <button class="day-pill active" onclick="filterCards('ALL', this)">全部 (12)</button>
+      <button class="day-pill" onclick="filterCards('Day 1', this)">Day 1</button>
+      <button class="day-pill" onclick="filterCards('Day 2', this)">Day 2</button>
+      <button class="day-pill" onclick="filterCards('Day 3', this)">Day 3</button>
+      <button class="day-pill" onclick="filterCards('Day 4', this)">Day 4</button>
+      <button class="day-pill" onclick="filterCards('Day 5', this)">Day 5</button>
+    </div>
+    <div id="flashcardsContainer"></div>
+  </section>
+
+  <!-- ==================== TAB 5: 攝影裝備與行前清單 ==================== -->
+  <section id="tab-prep" class="tab-panel">
+    <div class="card">
+      <div class="card-title"><span>📷 雪國攝影與低溫實戰備忘</span></div>
+      <ul class="prep-list">
+        <li><strong>2 月光線時間：</strong>日出約 06:40、日落約 17:20、藍調時刻 17:30–17:55。</li>
+        <li><strong>松本城 35mm 機位：</strong>18:00 光雕秀站「內護城河西南側（埋橋方向）」，可將天守閣與完整水中倒影一次收進畫面。</li>
+        <li><strong>防結露 SOP（極重要）：</strong>隨身帶 2 個大型密封夾鏈袋。從零下戶外進溫暖室內前，先在<strong>室外</strong>把相機與鏡頭封入袋內，進室內靜置 15–20 分鐘回溫再打開。</li>
+        <li><strong>電池保暖：</strong>備用電池務必放貼身內袋（近體溫處），零下環境掉電極快。</li>
+        <li><strong>雙腳防寒防滑：</strong>登松本城須脫鞋、木地板極冰，<strong>必穿厚羊毛襪</strong>；地獄谷與戶隱雪道穿防水防滑靴或租冰爪。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>✅ 行前預約與打包檢核表</span>
+        <span class="badge ok" id="chkProgress">0/11</span>
+      </div>
+      <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:6px;">勾選進度會自動儲存在手機瀏覽器中（離線有效）</div>
+      <div id="checklistContainer"></div>
+    </div>
+  </section>
+</main>
+
+<!-- Bottom Navigation -->
+<nav class="bottom-nav">
+  <button class="nav-btn active" onclick="switchTab('overview', this)"><span class="ico">📋</span><span>總覽</span></button>
+  <button class="nav-btn" onclick="switchTab('itinerary', this)"><span class="ico">🗓️</span><span>行程</span></button>
+  <button class="nav-btn" onclick="switchTab('food', this)"><span class="ico">🍜</span><span>美食</span></button>
+  <button class="nav-btn" onclick="switchTab('cards', this)"><span class="ico">💬</span><span>字卡</span></button>
+  <button class="nav-btn" onclick="switchTab('prep', this)"><span class="ico">📷</span><span>裝備</span></button>
+</nav>
+
+<!-- Fullscreen Display Modal -->
+<div class="modal-overlay" id="displayModal" onclick="if(event.target===this) closeModal()">
+  <div class="modal-top">
+    <span class="badge" id="modalTag" style="background:rgba(255,255,255,0.18);color:#fff;font-size:0.84rem;padding:5px 12px;">情境</span>
+    <div class="modal-controls">
+      <button class="modal-size-btn" onclick="adjustModalFont(-0.2)">A-</button>
+      <button class="modal-size-btn" onclick="adjustModalFont(0.2)">A+</button>
+      <button class="modal-close" onclick="closeModal()">✕ 關閉</button>
+    </div>
+  </div>
+  <div class="modal-body">
+    <div class="modal-jp" id="modalJp"></div>
+    <div class="modal-zh" id="modalZh"></div>
+    <div class="modal-speak" id="modalSpeak"></div>
+  </div>
+  <div style="text-align:center;font-size:0.8rem;color:#94a3b8;">可將手機直接遞給對方閱讀</div>
+</div>
+
+<script>
+const FLASHCARDS = [{"id": 1, "day": "Day 1", "tag": "交通", "title": "現場買北陸新幹線指定席（靠窗）", "when": "成田二航 B1 或上野站售票櫃檯／售票機", "jp_display": "長野（ながの）行きの新幹線（しんかんせん）、指定席（していせき）を1枚（いちまい）お願いします。窓側（まどがわ）がいいです。", "zh": "我要一張往長野的新幹線指定席，希望能靠窗。", "speak_jp": "長野まで、指定席1枚お願いします。", "romaji": "Nagano made, shiteiseki ichimai onegaishimasu."}, {"id": 2, "day": "Day 1", "tag": "住宿", "title": "飯店辦理入住", "when": "Dormy Inn 長野／押上京成里士滿櫃檯", "jp_display": "チェックインをお願いします。予約（よやく）しています。", "zh": "我要辦理入住，已經預約了。", "speak_jp": "チェックインをお願いします。", "romaji": "Chekku-in o onegaishimasu."}, {"id": 3, "day": "Day 2", "tag": "關鍵", "title": "★ Dormy Inn 跨夜免費寄放大行李", "when": "2/8 退房時（告知 2/9 會回來續住）", "jp_display": "明日（あした）2月9日（にがつここのか）もこちらに宿泊（しゅくはく）します。このスーツケースを明日（あした）まで預（あず）かっていただけますか？", "zh": "我明天 2 月 9 日也會住這裡，請問可以把這個行李箱寄放到明天嗎？", "speak_jp": "明日も泊まります。これを明日まで預けられますか？", "romaji": "Ashita mo tomarimasu. Kore o ashita made azukeraremasu ka?"}, {"id": 4, "day": "Day 2", "tag": "交通", "title": "確認戶隱巴士是否開到奧社入口", "when": "長野站善光寺口 7 號站牌上車前", "jp_display": "このバスは戸隠奥社入口（とがくしおくしゃいりぐち）まで行（い）きますか？予約（よやく）しています。", "zh": "這班巴士有開到戶隱奧社入口嗎？我已經預約了。", "speak_jp": "戸隠奥社入口まで行きますか？", "romaji": "Togakushi Okusha-iriguchi made ikimasu ka?"}, {"id": 5, "day": "Day 2", "tag": "參拜", "title": "戶隱中社領冬季御朱印", "when": "戶隱神社中社授與所（09:00–17:00）", "jp_display": "御朱印（ごしゅいん）をいただけますか？", "zh": "請問可以寫御朱印嗎？", "speak_jp": "御朱印をお願いします。", "romaji": "Goshuin o onegaishimasu."}, {"id": 6, "day": "Day 2", "tag": "接駁", "title": "湯田中站找澀飯店接駁車", "when": "抵達湯田中站出站後（可請站務員協助撥打）", "jp_display": "本日（ほんじつ）「渋（しぶ）ホテル」に宿泊（しゅくはく）します。送迎（そうげい）バスはありますか？（電話：0269-33-2551）", "zh": "我今天入住澀飯店，請問有接駁車嗎？", "speak_jp": "渋ホテルの送迎バスはどこですか？", "romaji": "Shibu hoteru no sōgei basu wa doko desu ka?"}, {"id": 7, "day": "Day 2", "tag": "溫泉", "title": "澀飯店借外湯鑰匙與問推薦", "when": "澀飯店櫃檯", "jp_display": "外湯（そとゆ）巡（めぐ）りの鍵（かぎ）を借（か）りたいです。おすすめの外湯（そとゆ）はどれですか？", "zh": "我想借外湯巡禮的鑰匙，請問最推薦哪一間外湯？", "speak_jp": "外湯の鍵をお願いします。", "romaji": "Sotoyu no kagi o onegaishimasu."}, {"id": 8, "day": "Day 3", "tag": "雪地", "title": "地獄谷入口租簡易防滑冰爪", "when": "野猿公苑入口商店／裝備租借處", "jp_display": "靴（くつ）の滑（すべ）り止（ど）め（アイゼン）を借（か）りたいです。この靴（くつ）に合（あ）うサイズをお願いします。", "zh": "我想租鞋子的防滑冰爪，請給我適合這雙鞋的尺寸。", "speak_jp": "滑り止めを借りたいです。", "romaji": "Suberidome o karitai desu."}, {"id": 9, "day": "Day 3", "tag": "交通", "title": "現場買 JR 特急信濃號往松本", "when": "JR 長野站售票處／售票機", "jp_display": "松本（まつもと）行きの特急（とっきゅう）しなの、指定席（していせき）を1枚（いちまい）お願いします。", "zh": "請給我一張往松本的特急信濃號指定席。", "speak_jp": "松本まで、特急1枚お願いします。", "romaji": "Matsumoto made, tokkyū ichimai onegaishimasu."}, {"id": 10, "day": "Day 3", "tag": "美食", "title": "獨食餐廳／居酒屋點地酒與招牌", "when": "長野或松本餐廳／居酒屋入座時", "jp_display": "一人（ひとり）ですが、大丈夫（だいじょうぶ）ですか？長野（ながの）の地酒（じざけ）とおすすめのおつまみをお願いします。", "zh": "我一個人，請問可以入座嗎？請推薦長野地酒和下酒菜。", "speak_jp": "一人です。おすすめはどれですか？", "romaji": "Hitori desu. Osusume wa dore desu ka?"}, {"id": 11, "day": "Day 4", "tag": "小吃", "title": "善光寺仲見世通買信州烤餅", "when": "仲見世通おやき專賣店", "jp_display": "おやきを1つ（ひとつ）ください。おすすめの味（あじ）はどれですか？", "zh": "請給我一個烤餅，請問最推薦什麼口味？", "speak_jp": "これ、1つください。ここで食べます。", "romaji": "Kore, hitotsu kudasai. Koko de tabemasu."}, {"id": 12, "day": "Day 5", "tag": "防呆", "title": "★ 押上站確認直達成田二航月台", "when": "2/11 押上站進閘門前詢問站務員", "jp_display": "成田空港（なりたくうこう）第2（だいに）ターミナルへ行（い）きたいです。次（つぎ）のアクセス特急（とっきゅう）は何番線（なんばんせん）ですか？", "zh": "我要去成田機場第二航廈，請問下一班 Access 特急在第幾月台？", "speak_jp": "成田空港行き、何番線ですか？", "romaji": "Narita-kūkō iki, nanbansen desu ka?"}];
+
+const CHECKLIST_ITEMS = [
+  "[近期] 確認新訂的 2/8 澀飯店訂單餐食方案，並訊息預約湯田中站接駁車",
+  "[1/7前] Alpico 官網預約 2/8 戶隱觀光特急（須選「戶隱奧社入口」）",
+  "[1/7前] 地獄谷野猿公苑官網預約 2/9 冬季時段門票",
+  "[票券] 北陸新幹線＆特急信濃號採「現場售票機購票」（免搶票保留彈性）",
+  "[2/4前] 確認 2/7 Dormy Inn 長野最終無需取消 (23:59止)",
+  "[2/6前] 確認 2/9 Dormy Inn 長野最終無需取消 (23:59止)",
+  "[2/9前] 確認 2/10 押上京成里士滿最終無需取消 (23:59止)",
+  "[裝備] 相機防結露大型透明密封夾鏈袋 × 2",
+  "[裝備] 相機備用電池（行前充飽，雪地放貼身內袋）",
+  "[裝備] 防水防滑雪靴 ＋ 登松本城用厚羊毛襪",
+  "[裝備] 輕裝過夜小背包（Day 2 帶去澀溫泉用）＋ iPhone Suica 儲值"
+];
+
+let modalJpRem = 1.75;
+
+function setFontSize(pxVal, btn) {
+  document.documentElement.style.fontSize = pxVal + 'px';
+  localStorage.setItem('nagano_font_px', String(pxVal));
+  document.querySelectorAll('#fontBtns .font-pill').forEach(b => {
+    b.classList.toggle('active', parseFloat(b.dataset.size) === parseFloat(pxVal));
+  });
+}
+
+function adjustModalFont(delta) {
+  modalJpRem = Math.min(3.0, Math.max(1.2, +(modalJpRem + delta).toFixed(2)));
+  document.getElementById('modalJp').style.fontSize = modalJpRem + 'rem';
+}
+
+function switchTab(tabName, btn) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.getElementById('tab-' + tabName).classList.add('active');
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+function selectDay(dayNum, btn) {
+  document.querySelectorAll('.day-content').forEach(d => d.classList.remove('active'));
+  document.getElementById('day-' + dayNum).classList.add('active');
+  document.querySelectorAll('#tab-itinerary .day-pill').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+
+function renderFlashcards(filterDay) {
+  const box = document.getElementById('flashcardsContainer');
+  const list = filterDay === 'ALL' ? FLASHCARDS : FLASHCARDS.filter(c => c.day === filterDay);
+  box.innerHTML = list.map(c => `
+    <div class="fc-card" onclick='openCardModal(${c.id})'>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+        <strong class="fc-title-text">#${c.id} ${c.title}</strong>
+        <span class="badge ${c.tag==='關鍵'||c.tag==='防呆'?'danger':''}">${c.day} · ${c.tag}</span>
+      </div>
+      <div class="fc-when">時機：${c.when}</div>
+      <div class="fc-jp-preview">${c.jp_display}</div>
+      <div class="fc-zh">${c.zh}</div>
+      <div class="fc-speak">🗣️ 開口說：${c.speak_jp} <span style="font-weight:400;opacity:0.85;">(${c.romaji})</span></div>
+    </div>
+  `).join('');
+}
+
+function filterCards(day, btn) {
+  document.querySelectorAll('#fcFilter .day-pill').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderFlashcards(day);
+}
+
+function openCardModal(id) {
+  const c = FLASHCARDS.find(x => x.id === id);
+  if (!c) return;
+  openModal(c.day + ' · ' + c.title, c.jp_display, c.zh, '🗣️ 開口練習：' + c.speak_jp + ' (' + c.romaji + ')');
+}
+
+function openModal(tag, jp, zh, speak) {
+  modalJpRem = 1.75;
+  document.getElementById('modalJp').style.fontSize = modalJpRem + 'rem';
+  document.getElementById('modalTag').textContent = tag;
+  document.getElementById('modalJp').innerText = jp;
+  document.getElementById('modalZh').textContent = zh;
+  document.getElementById('modalSpeak').textContent = speak;
+  document.getElementById('displayModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('displayModal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function toggleTheme() {
+  const root = document.documentElement;
+  const isDark = root.getAttribute('data-theme') === 'dark';
+  if (isDark) {
+    root.removeAttribute('data-theme');
+    localStorage.setItem('nagano_theme', 'light');
+    document.getElementById('themeToggle').textContent = '🌙 夜間模式';
+  } else {
+    root.setAttribute('data-theme', 'dark');
+    localStorage.setItem('nagano_theme', 'dark');
+    document.getElementById('themeToggle').textContent = '☀️ 日間模式';
+  }
+}
+
+function initChecklist() {
+  const saved = JSON.parse(localStorage.getItem('nagano_chk_v2') || '{}');
+  const box = document.getElementById('checklistContainer');
+  box.innerHTML = CHECKLIST_ITEMS.map((text, idx) => {
+    const checked = !!saved[idx];
+    return `
+      <label class="chk-item ${checked ? 'done' : ''}" id="chk-row-${idx}">
+        <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleCheck(${idx}, this.checked)">
+        <span class="chk-text">${text}</span>
+      </label>
+    `;
+  }).join('');
+  updateProgress();
+}
+
+function toggleCheck(idx, val) {
+  const saved = JSON.parse(localStorage.getItem('nagano_chk_v2') || '{}');
+  saved[idx] = val;
+  localStorage.setItem('nagano_chk_v2', JSON.stringify(saved));
+  document.getElementById('chk-row-' + idx).classList.toggle('done', val);
+  updateProgress();
+}
+
+function updateProgress() {
+  const saved = JSON.parse(localStorage.getItem('nagano_chk_v2') || '{}');
+  const done = Object.values(saved).filter(Boolean).length;
+  document.getElementById('chkProgress').textContent = done + '/' + CHECKLIST_ITEMS.length;
+}
+
+// Init
+if (localStorage.getItem('nagano_theme') === 'dark') {
+  document.documentElement.setAttribute('data-theme', 'dark');
+  document.getElementById('themeToggle').textContent = '☀️ 日間模式';
+}
+const savedFont = localStorage.getItem('nagano_font_px');
+if (savedFont) {
+  setFontSize(parseFloat(savedFont));
+}
+renderFlashcards('ALL');
+initChecklist();
+</script>
+</body>
+</html>
