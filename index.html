@@ -5,79 +5,77 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#16406B" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#090E17" media="(prefers-color-scheme: dark)">
-<title>2027 信州雪國獨旅手冊（最終版）｜劉建欣</title>
+<meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111419" media="(prefers-color-scheme: dark)">
+<title>2027 信州雪國獨旅手冊｜冬紀行旅帖</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&family=Shippori+Mincho:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #F3F6FA;
-    --bg-glow: radial-gradient(ellipse 90% 45% at 50% -10%, rgba(29, 78, 137, 0.12), transparent 70%);
-    --surface: #FFFFFF;
-    --surface-2: #EEF2F7;
-    --surface-hover: #E5ECF5;
-    --text: #0F172A;
-    --text-muted: #475569;
-    --border: #DCE3EE;
-    --border-strong: #C5D1E2;
-    --accent: #16406B;
-    --accent-light: #1F578F;
-    --accent-soft: #E8F0FA;
-    --on-accent: #FFFFFF;
-    --amber: #9A4109;
-    --amber-soft: #FEF3E2;
-    --amber-border: #F5D5A8;
-    --danger: #B91C1C;
-    --danger-soft: #FEE2E2;
-    --danger-border: #FECACA;
-    --ok: #146C38;
-    --ok-soft: #E2F7EA;
-    --ok-border: #BBEAD0;
-    --nav-bg: rgba(255, 255, 255, 0.88);
-    --hero-bg: linear-gradient(135deg, #102B48 0%, #1B4674 58%, #285E94 100%);
-    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
-    --shadow: 0 4px 18px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
-    --shadow-dock: 0 8px 32px rgba(15, 23, 42, 0.12), 0 1px 3px rgba(15, 23, 42, 0.06);
-    --ring: #16406B;
-    --radius-card: 18px;
-    --radius-sm: 11px;
+    /* 日本傳統色：胡粉和紙 × 墨色 × 勝色(鐵紺) × 鳥居朱印 × 戶隱杉綠 */
+    --bg: #F5F1E8;
+    --surface: #FCFBF7;
+    --surface-2: #EFEAE0;
+    --surface-hover: #E7E0D3;
+    --text: #1F1D1A;
+    --text-muted: #5C554B;
+    --border: #DDD4C5;
+    --border-strong: #C6B9A4;
+    --accent: #22384F;        /* 勝色・深冬藍染 */
+    --accent-light: #2E4B69;
+    --accent-soft: #E9EFF4;
+    --on-accent: #FCFBF7;
+    --vermilion: #B5382A;     /* 朱色・鳥居與落款印 */
+    --vermilion-soft: #FAECE9;
+    --vermilion-border: #E8C0BA;
+    --gold: #8A5D1E;          /* 檜木琥珀 */
+    --gold-soft: #FBF2E3;
+    --gold-border: #E8D2AB;
+    --pine: #26533D;          /* 戶隱巨杉常磐綠 */
+    --pine-soft: #E8F2EC;
+    --pine-border: #BBD7C6;
+    --nav-bg: rgba(245, 241, 232, 0.92);
+    --hero-bg: linear-gradient(168deg, #131E2B 0%, #1F3246 54%, #2E465E 100%);
+    --shadow-sm: 0 1px 2px rgba(31, 29, 26, 0.05);
+    --shadow: 0 3px 14px rgba(31, 29, 26, 0.06), 0 1px 2px rgba(31, 29, 26, 0.04);
+    --ring: #B5382A;
+    --radius-card: 10px;
+    --radius-sm: 7px;
     --font-sans: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "PingFang TC", "Hiragino Sans", "Microsoft JhengHei", sans-serif;
-    --font-serif: "Noto Serif TC", "Hiragino Mincho ProN", Georgia, serif;
+    --font-serif: "Shippori Mincho", "Noto Serif TC", "Hiragino Mincho ProN", Georgia, serif;
     --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   [data-theme="dark"] {
-    --bg: #080D16;
-    --bg-glow: radial-gradient(ellipse 90% 45% at 50% -10%, rgba(96, 165, 250, 0.14), transparent 70%);
-    --surface: #111927;
-    --surface-2: #192336;
-    --surface-hover: #212E45;
-    --text: #F1F5F9;
-    --text-muted: #94A3B8;
-    --border: #233046;
-    --border-strong: #324461;
-    --accent: #60A5FA;
-    --accent-light: #93C5FD;
-    --accent-soft: rgba(96, 165, 250, 0.14);
-    --on-accent: #08101D;
-    --amber: #FBBF24;
-    --amber-soft: rgba(251, 191, 36, 0.13);
-    --amber-border: rgba(251, 191, 36, 0.3);
-    --danger: #FCA5A5;
-    --danger-soft: rgba(248, 113, 113, 0.14);
-    --danger-border: rgba(248, 113, 113, 0.3);
-    --ok: #4ADE80;
-    --ok-soft: rgba(74, 222, 128, 0.13);
-    --ok-border: rgba(74, 222, 128, 0.28);
-    --nav-bg: rgba(17, 25, 39, 0.88);
-    --hero-bg: linear-gradient(135deg, #0D1B2E 0%, #153154 55%, #1D416E 100%);
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
-    --shadow: 0 6px 24px rgba(0, 0, 0, 0.38), 0 1px 2px rgba(0, 0, 0, 0.3);
-    --shadow-dock: 0 12px 36px rgba(0, 0, 0, 0.55);
-    --ring: #93C5FD;
+    /* 雪夜墨色 × 溫泉暖紙燈 × 銀雪 */
+    --bg: #101318;
+    --surface: #171C23;
+    --surface-2: #202630;
+    --surface-hover: #29313E;
+    --text: #F2EEE6;
+    --text-muted: #ABA396;
+    --border: #2C3340;
+    --border-strong: #3E4859;
+    --accent: #B8CFE6;
+    --accent-light: #D4E4F4;
+    --accent-soft: rgba(184, 207, 230, 0.13);
+    --on-accent: #101318;
+    --vermilion: #E56A5C;
+    --vermilion-soft: rgba(229, 106, 92, 0.14);
+    --vermilion-border: rgba(229, 106, 92, 0.32);
+    --gold: #E2B46D;
+    --gold-soft: rgba(226, 180, 109, 0.13);
+    --gold-border: rgba(226, 180, 109, 0.3);
+    --pine: #7CC29E;
+    --pine-soft: rgba(124, 194, 158, 0.13);
+    --pine-border: rgba(124, 194, 158, 0.3);
+    --nav-bg: rgba(16, 19, 24, 0.92);
+    --hero-bg: linear-gradient(168deg, #0B111A 0%, #152333 55%, #1E3145 100%);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow: 0 6px 22px rgba(0, 0, 0, 0.42);
+    --ring: #E56A5C;
   }
 
   html {
@@ -96,17 +94,19 @@
     padding: 0;
     font-family: var(--font-sans);
     background-color: var(--bg);
-    background-image: var(--bg-glow);
-    background-repeat: no-repeat;
+    /* Subtle Japanese washi paper fiber texture via radial dot pattern */
+    background-image:
+      radial-gradient(rgba(120, 105, 85, 0.055) 1px, transparent 0),
+      radial-gradient(rgba(120, 105, 85, 0.035) 1px, transparent 0);
+    background-size: 24px 24px;
+    background-position: 0 0, 12px 12px;
     color: var(--text);
     font-size: 1rem;
-    line-height: 1.62;
-    padding-bottom: calc(6.2rem + env(safe-area-inset-bottom));
+    line-height: 1.66;
+    padding-bottom: calc(5.8rem + env(safe-area-inset-bottom));
     -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
   }
 
-  /* Focus accessibility */
   button:focus-visible,
   a:focus-visible,
   summary:focus-visible,
@@ -115,30 +115,30 @@
     outline-offset: 2px;
   }
 
-  /* Shared SVG icon sizing */
+  /* Shared SVG Icons */
   .svg-ico {
     width: 16px;
     height: 16px;
     flex-shrink: 0;
     stroke: currentColor;
     fill: none;
-    stroke-width: 1.9;
+    stroke-width: 1.75;
     stroke-linecap: round;
     stroke-linejoin: round;
   }
   .svg-ico.md { width: 19px; height: 19px; }
-  .svg-ico.lg { width: 22px; height: 22px; }
+  .svg-ico.lg { width: 21px; height: 21px; }
 
-  /* Sticky Top Header */
+  /* Sticky Washi Header */
   header {
     position: sticky;
     top: 0;
     z-index: 40;
     background: var(--nav-bg);
-    backdrop-filter: blur(18px) saturate(160%);
-    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--border);
-    padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
+    padding: calc(10px + env(safe-area-inset-top)) 16px 9px;
   }
   .header-inner {
     max-width: 720px;
@@ -156,29 +156,39 @@
     gap: 10px;
     min-width: 0;
   }
-  .brand-mark {
-    width: 36px;
-    height: 36px;
-    border-radius: 11px;
-    background: var(--hero-bg);
-    color: #FFFFFF;
+  /* Traditional Red Hanko Stamp Mark */
+  .hanko-mark {
+    width: 34px;
+    height: 34px;
+    border: 1.8px solid var(--vermilion);
+    border-radius: 5px;
+    color: var(--vermilion);
+    background: var(--vermilion-soft);
+    font-family: var(--font-serif);
+    font-size: 0.72rem;
+    font-weight: 800;
+    line-height: 1.05;
     display: flex;
     align-items: center;
     justify-content: center;
+    text-align: center;
+    letter-spacing: 0.5px;
     flex-shrink: 0;
-    box-shadow: var(--shadow-sm);
+    writing-mode: vertical-rl;
+    padding: 2px;
   }
   .brand-title {
     font-family: var(--font-serif);
-    font-size: 1.06rem;
-    font-weight: 700;
-    letter-spacing: 0.4px;
+    font-size: 1.08rem;
+    font-weight: 800;
+    letter-spacing: 1px;
     line-height: 1.25;
   }
   .brand-sub {
-    font-size: 0.76rem;
+    font-size: 0.75rem;
     color: var(--text-muted);
-    margin-top: 1px;
+    letter-spacing: 0.3px;
+    margin-top: 2px;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -187,74 +197,69 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    background: var(--surface-2);
-    border: 1px solid var(--border);
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
     color: var(--text);
-    padding: 0 13px;
-    min-height: 40px;
-    border-radius: 999px;
-    font-size: 0.8rem;
+    padding: 0 12px;
+    min-height: 38px;
+    border-radius: 6px;
+    font-size: 0.79rem;
     font-weight: 700;
-    font-family: inherit;
+    font-family: var(--font-serif);
+    letter-spacing: 0.5px;
     cursor: pointer;
     white-space: nowrap;
     flex-shrink: 0;
-    transition: background-color 0.15s ease, border-color 0.15s ease;
+    transition: background-color 0.15s ease;
   }
-  .theme-btn:hover { background: var(--surface-hover); }
-  .theme-btn:active { opacity: 0.8; }
+  .theme-btn:hover { background: var(--surface-2); }
+  .theme-btn:active { opacity: 0.78; }
 
-  /* Segmented Font Size Control */
+  /* Font Size Bar */
   .font-bar {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    margin-top: 9px;
-    padding-top: 8px;
-    border-top: 1px solid var(--border);
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px dashed var(--border);
   }
   .font-label {
     display: inline-flex;
     align-items: center;
     gap: 5px;
+    font-family: var(--font-serif);
     font-size: 0.78rem;
     font-weight: 700;
     color: var(--text-muted);
+    letter-spacing: 0.5px;
     white-space: nowrap;
   }
   .font-btns {
     display: inline-flex;
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 2px;
-    gap: 2px;
+    gap: 4px;
   }
   .font-pill {
-    border: none;
-    background: transparent;
+    border: 1px solid var(--border);
+    background: var(--surface);
     color: var(--text-muted);
-    border-radius: 8px;
-    padding: 5px 11px;
+    border-radius: 5px;
+    padding: 4px 10px;
     min-height: 32px;
     font-size: 13px;
     font-weight: 700;
     font-family: inherit;
     cursor: pointer;
-    min-width: 46px;
+    min-width: 44px;
     text-align: center;
-    transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+    transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
   }
-  .font-pill:hover { color: var(--text); }
+  .font-pill:hover { color: var(--text); border-color: var(--border-strong); }
   .font-pill.active {
-    background: var(--surface);
-    color: var(--accent);
-    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12);
-  }
-  [data-theme="dark"] .font-pill.active {
     background: var(--accent);
     color: var(--on-accent);
+    border-color: var(--accent);
   }
 
   /* Main Container */
@@ -266,76 +271,115 @@
   .tab-panel { display: none; }
   .tab-panel.active {
     display: block;
-    animation: fadeUp 0.22s var(--ease);
+    animation: fadeUp 0.24s var(--ease);
   }
   @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(6px); }
+    from { opacity: 0; transform: translateY(5px); }
     to { opacity: 1; transform: translateY(0); }
   }
 
-  /* Editorial Snow Country Hero Banner */
-  .hero-banner {
+  /* =========================================================
+     JAPANESE SNOW-COUNTRY SCROLL HERO (信州・雪見旅帖)
+     ========================================================= */
+  .yukiguni-hero {
     position: relative;
     overflow: hidden;
     background: var(--hero-bg);
-    color: #FFFFFF;
-    border-radius: 22px;
-    padding: 20px 20px 18px;
-    margin-bottom: 16px;
-    box-shadow: 0 12px 30px rgba(16, 43, 72, 0.22);
+    color: #F6F3EC;
+    border-radius: 12px;
+    padding: 22px 20px 20px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 12px 28px rgba(19, 30, 43, 0.24);
   }
-  .hero-banner::before {
+  /* Subtle warm lantern moon glow + misty snow sky */
+  .yukiguni-hero::before {
     content: "";
     position: absolute;
     inset: 0;
     background:
-      radial-gradient(circle at 85% 20%, rgba(147, 197, 253, 0.26), transparent 48%),
-      radial-gradient(circle at 12% 88%, rgba(251, 191, 36, 0.14), transparent 45%);
+      radial-gradient(circle at 20% 24%, rgba(250, 240, 220, 0.16), transparent 36%),
+      radial-gradient(circle at 82% 16%, rgba(190, 215, 240, 0.14), transparent 44%);
     pointer-events: none;
   }
-  .hero-mountains {
+  /* Delicate drifting snow dots inside hero */
+  .snow-layer {
     position: absolute;
-    right: -8px;
-    bottom: -4px;
-    width: 240px;
-    height: 110px;
-    opacity: 0.14;
+    inset: 0;
     pointer-events: none;
+    overflow: hidden;
+  }
+  .flake {
+    position: absolute;
+    top: -10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.78);
+    animation: snowfall linear infinite;
+  }
+  .flake:nth-child(1)  { left: 8%;  width: 3px; height: 3px; animation-duration: 9s;  animation-delay: 0s;   opacity: 0.65; }
+  .flake:nth-child(2)  { left: 19%; width: 4px; height: 4px; animation-duration: 12s; animation-delay: -3s;  opacity: 0.45; }
+  .flake:nth-child(3)  { left: 31%; width: 2.5px; height: 2.5px; animation-duration: 8s; animation-delay: -5s; opacity: 0.7; }
+  .flake:nth-child(4)  { left: 45%; width: 4px; height: 4px; animation-duration: 13s; animation-delay: -2s;  opacity: 0.5; }
+  .flake:nth-child(5)  { left: 58%; width: 3px; height: 3px; animation-duration: 10s; animation-delay: -6s;  opacity: 0.75; }
+  .flake:nth-child(6)  { left: 71%; width: 4.5px; height: 4.5px; animation-duration: 14s; animation-delay: -1s; opacity: 0.4; }
+  .flake:nth-child(7)  { left: 83%; width: 3px; height: 3px; animation-duration: 9.5s; animation-delay: -4s; opacity: 0.65; }
+  .flake:nth-child(8)  { left: 92%; width: 3.5px; height: 3.5px; animation-duration: 11s; animation-delay: -7s; opacity: 0.55; }
+  @keyframes snowfall {
+    0%   { transform: translate3d(0, -10px, 0); }
+    50%  { transform: translate3d(10px, 95px, 0); }
+    100% { transform: translate3d(-6px, 210px, 0); }
+  }
+
+  /* Japanese Ink Mountain & Cedar Torii Silhouette */
+  .hero-art {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 92px;
+    pointer-events: none;
+    opacity: 0.24;
+  }
+
+  .hero-layout {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .hero-left {
+    flex: 1;
+    min-width: 0;
   }
   .hero-kicker {
-    position: relative;
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 1.2px;
-    text-transform: uppercase;
-    background: rgba(255, 255, 255, 0.14);
-    border: 1px solid rgba(255, 255, 255, 0.22);
-    color: #E2EEFF;
-    padding: 4px 10px;
-    border-radius: 999px;
-    margin-bottom: 10px;
+    font-family: var(--font-serif);
+    font-size: 0.76rem;
+    letter-spacing: 2.2px;
+    color: rgba(246, 243, 236, 0.84);
+    margin-bottom: 8px;
   }
   .hero-title {
-    position: relative;
     font-family: var(--font-serif);
-    font-size: 1.48rem;
-    font-weight: 900;
-    letter-spacing: 0.8px;
-    margin: 0 0 6px;
-    line-height: 1.3;
+    font-size: 1.56rem;
+    font-weight: 800;
+    letter-spacing: 2.4px;
+    margin: 0 0 8px;
+    line-height: 1.32;
+    color: #FFFFFF;
   }
   .hero-route {
-    position: relative;
     font-size: 0.85rem;
-    color: rgba(241, 245, 249, 0.88);
-    margin: 0 0 14px;
+    color: rgba(242, 238, 230, 0.84);
+    letter-spacing: 0.5px;
+    margin: 0 0 16px;
+    line-height: 1.65;
   }
   .hero-stats {
-    position: relative;
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
@@ -344,33 +388,82 @@
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    font-size: 0.78rem;
-    font-weight: 700;
-    background: rgba(8, 16, 29, 0.34);
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    padding: 5px 11px;
-    border-radius: 10px;
-    color: #F8FAFC;
+    font-size: 0.77rem;
+    font-weight: 600;
+    background: rgba(15, 22, 32, 0.42);
+    border: 1px solid rgba(246, 243, 236, 0.24);
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: #F6F3EC;
+    letter-spacing: 0.4px;
+  }
+  .hero-chip.stamp {
+    background: rgba(181, 56, 42, 0.88);
+    border-color: rgba(255, 225, 220, 0.35);
+    color: #FFFFFF;
+    font-family: var(--font-serif);
   }
 
-  /* Cards */
+  /* Vertical Japanese Calligraphy Strip + Red Seal */
+  .hero-vertical {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    padding-left: 12px;
+    border-left: 1px solid rgba(246, 243, 236, 0.22);
+  }
+  .v-text {
+    writing-mode: vertical-rl;
+    font-family: var(--font-serif);
+    font-size: 0.8rem;
+    letter-spacing: 3.5px;
+    color: rgba(246, 243, 236, 0.85);
+    line-height: 1.4;
+  }
+  .hero-seal {
+    width: 30px;
+    height: 30px;
+    border: 1.5px solid #F08A7E;
+    color: #FFE4E0;
+    background: rgba(181, 56, 42, 0.78);
+    border-radius: 3px;
+    font-family: var(--font-serif);
+    font-size: 0.68rem;
+    font-weight: 800;
+    writing-mode: vertical-rl;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 1px;
+  }
+
+  /* =========================================================
+     WASHI STATIONERY CARDS (和紙卡片)
+     ========================================================= */
   .card {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius-card);
-    padding: 1.1rem;
+    padding: 1.12rem;
     margin-bottom: 14px;
     box-shadow: var(--shadow);
+    position: relative;
   }
-  .card.stay-indigo { border-left: 4px solid var(--accent); }
-  .card.stay-amber { border-left: 4px solid var(--amber); }
-  .card.stay-ok { border-left: 4px solid var(--ok); }
+  /* Subtle traditional top-line accent for lodging cards */
+  .card.stay-indigo { border-top: 3px solid var(--accent); }
+  .card.stay-amber  { border-top: 3px solid var(--gold); }
+  .card.stay-ok     { border-top: 3px solid var(--pine); }
 
   .card-title {
     font-family: var(--font-serif);
-    font-size: 1.06rem;
-    font-weight: 700;
+    font-size: 1.08rem;
+    font-weight: 800;
+    letter-spacing: 0.6px;
     margin: 0 0 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -384,9 +477,9 @@
     gap: 8px;
   }
   .title-ico {
-    width: 30px;
-    height: 30px;
-    border-radius: 9px;
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
     background: var(--accent-soft);
     color: var(--accent);
     display: inline-flex;
@@ -394,76 +487,106 @@
     justify-content: center;
     flex-shrink: 0;
   }
-  .title-ico.amber { background: var(--amber-soft); color: var(--amber); }
-  .title-ico.ok { background: var(--ok-soft); color: var(--ok); }
+  .title-ico.ok { background: var(--pine-soft); color: var(--pine); }
 
+  /* Japanese Editorial Section Divider */
   .section-label {
     display: flex;
     align-items: center;
-    gap: 7px;
-    font-size: 0.8rem;
+    gap: 9px;
+    font-family: var(--font-serif);
+    font-size: 0.86rem;
     font-weight: 800;
-    letter-spacing: 0.7px;
-    color: var(--text-muted);
-    margin: 22px 4px 10px;
-    text-transform: uppercase;
+    letter-spacing: 1.4px;
+    color: var(--text);
+    margin: 24px 2px 12px;
+  }
+  .section-num {
+    font-family: var(--font-serif);
+    font-size: 0.72rem;
+    color: var(--vermilion);
+    border: 1px solid var(--vermilion-border);
+    background: var(--vermilion-soft);
+    padding: 2px 7px;
+    border-radius: 3px;
+    letter-spacing: 1px;
   }
   .section-label::after {
     content: "";
     flex: 1;
     height: 1px;
-    background: var(--border);
+    background: linear-gradient(90deg, var(--border-strong), transparent);
   }
 
-  /* Badges */
+  /* Badges (Hanko / Tag feel) */
   .badge {
     display: inline-flex;
     align-items: center;
-    gap: 4px;
     font-family: var(--font-sans);
-    font-size: 0.74rem;
+    font-size: 0.73rem;
     font-weight: 700;
-    padding: 4px 10px;
-    border-radius: 999px;
+    padding: 3px 9px;
+    border-radius: 4px;
     background: var(--accent-soft);
     color: var(--accent);
+    border: 1px solid transparent;
     white-space: nowrap;
+    letter-spacing: 0.3px;
   }
-  .badge.amber { background: var(--amber-soft); color: var(--amber); }
-  .badge.danger { background: var(--danger-soft); color: var(--danger); }
-  .badge.ok { background: var(--ok-soft); color: var(--ok); }
+  .badge.amber { background: var(--gold-soft); color: var(--gold); border-color: var(--gold-border); }
+  .badge.danger { background: var(--vermilion-soft); color: var(--vermilion); border-color: var(--vermilion-border); }
+  .badge.ok { background: var(--pine-soft); color: var(--pine); border-color: var(--pine-border); }
 
-  /* Boarding Pass Flight Card */
+  /* =========================================================
+     JAPANESE KIPPU (切符) TICKET FLIGHT CARD
+     ========================================================= */
   .pnr-btn {
     display: inline-flex;
     align-items: center;
     gap: 6px;
     font-family: var(--font-mono);
-    background: var(--accent);
-    color: var(--on-accent);
-    border: none;
-    padding: 6px 11px;
+    background: var(--vermilion-soft);
+    color: var(--vermilion);
+    border: 1.5px solid var(--vermilion);
+    padding: 5px 10px;
     min-height: 34px;
-    border-radius: 8px;
+    border-radius: 5px;
     font-size: 0.84rem;
     font-weight: 700;
-    letter-spacing: 1.2px;
+    letter-spacing: 1.4px;
     cursor: pointer;
-    transition: opacity 0.15s ease;
+    transition: background-color 0.14s ease, color 0.14s ease;
   }
+  .pnr-btn:hover { background: var(--vermilion); color: #FFFFFF; }
   .pnr-btn:active { opacity: 0.8; }
 
   .flight-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 10px;
+    gap: 12px;
   }
   .flight-leg {
+    position: relative;
     background: var(--surface-2);
     border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 14px;
+    border-radius: 8px;
+    padding: 14px 16px;
   }
+  /* Kippu ticket side notches */
+  .flight-leg::before,
+  .flight-leg::after {
+    content: "";
+    position: absolute;
+    top: 56%;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+  .flight-leg::before { left: -7px; }
+  .flight-leg::after  { right: -7px; }
+
   .flight-top {
     display: flex;
     justify-content: space-between;
@@ -473,40 +596,43 @@
     margin-bottom: 10px;
   }
   .flight-date {
-    font-size: 0.8rem;
+    font-family: var(--font-serif);
+    font-size: 0.83rem;
     font-weight: 700;
     color: var(--text-muted);
   }
   .flight-no {
     font-family: var(--font-mono);
-    font-size: 0.78rem;
+    font-size: 0.76rem;
     font-weight: 700;
     color: var(--accent);
-    background: var(--accent-soft);
+    background: var(--surface);
+    border: 1px solid var(--border);
     padding: 2px 8px;
-    border-radius: 6px;
+    border-radius: 4px;
   }
   .flight-route {
     display: grid;
     grid-template-columns: auto 1fr auto;
     align-items: center;
     gap: 12px;
-    margin: 4px 0 8px;
+    margin: 4px 0 10px;
   }
   .airport-col { display: flex; flex-direction: column; }
   .airport-col.right { text-align: right; }
   .airport-code {
     font-family: var(--font-mono);
-    font-size: 1.28rem;
+    font-size: 1.3rem;
     font-weight: 700;
     line-height: 1.1;
+    letter-spacing: 0.8px;
     color: var(--text);
   }
   .airport-time {
     font-family: var(--font-mono);
     font-size: 0.88rem;
     font-weight: 700;
-    color: var(--accent);
+    color: var(--vermilion);
     margin-top: 2px;
   }
   .flight-line {
@@ -517,31 +643,30 @@
   }
   .flight-dur {
     font-family: var(--font-mono);
-    font-size: 0.74rem;
+    font-size: 0.73rem;
     color: var(--text-muted);
   }
   .flight-track {
     width: 100%;
     display: flex;
     align-items: center;
-    gap: 4px;
+    gap: 5px;
     color: var(--accent);
   }
   .flight-track::before,
   .flight-track::after {
     content: "";
     flex: 1;
-    height: 1px;
     border-top: 1.5px dashed var(--border-strong);
   }
   .flight-meta {
     font-size: 0.82rem;
     color: var(--text-muted);
-    padding-top: 8px;
-    border-top: 1px dashed var(--border);
+    padding-top: 9px;
+    border-top: 1px dashed var(--border-strong);
   }
 
-  /* Stay Info Block */
+  /* Stay Info */
   .info-block {
     font-size: 0.89rem;
     color: var(--text-muted);
@@ -549,24 +674,24 @@
     flex-direction: column;
     gap: 4px;
   }
-  .info-block strong { color: var(--text); }
+  .info-block strong { color: var(--text); font-weight: 700; }
   .stay-alert {
-    margin-top: 6px;
-    padding: 7px 10px;
-    border-radius: 9px;
+    margin-top: 8px;
+    padding: 7px 11px;
+    border-radius: 6px;
     font-size: 0.82rem;
     font-weight: 700;
-    background: var(--amber-soft);
-    color: var(--amber);
-    border: 1px solid var(--amber-border);
+    background: var(--gold-soft);
+    color: var(--gold);
+    border: 1px solid var(--gold-border);
   }
   .stay-alert.ok {
-    background: var(--ok-soft);
-    color: var(--ok);
-    border-color: var(--ok-border);
+    background: var(--pine-soft);
+    color: var(--pine);
+    border-color: var(--pine-border);
   }
 
-  /* Touch-friendly Buttons (min-height >= 44px) */
+  /* Buttons (min-height >= 44px) */
   .btn-row {
     display: flex;
     flex-wrap: wrap;
@@ -585,15 +710,15 @@
     font-weight: 700;
     font-family: inherit;
     text-decoration: none;
-    border: 1px solid var(--border);
+    border: 1px solid var(--border-strong);
     background: var(--surface-2);
     color: var(--text);
     cursor: pointer;
     flex: 1 1 auto;
-    min-width: 98px;
+    min-width: 96px;
     transition: background-color 0.14s ease, border-color 0.14s ease, opacity 0.12s ease;
   }
-  .btn:hover { background: var(--surface-hover); border-color: var(--border-strong); }
+  .btn:hover { background: var(--surface-hover); }
   .btn:active { opacity: 0.78; }
   .btn.primary {
     background: var(--accent);
@@ -607,13 +732,11 @@
     margin-top: 12px;
     background: var(--surface-2);
     border: 1px solid var(--border);
-    border-radius: 13px;
+    border-radius: 8px;
     overflow: hidden;
-    transition: border-color 0.16s ease;
+    transition: border-color 0.15s ease;
   }
-  .video-fold[open] {
-    border-color: var(--accent);
-  }
+  .video-fold[open] { border-color: var(--vermilion); }
   .video-fold summary {
     padding: 11px 13px;
     min-height: 46px;
@@ -637,8 +760,8 @@
   .yt-pill {
     width: 28px;
     height: 28px;
-    border-radius: 8px;
-    background: #DC2626;
+    border-radius: 5px;
+    background: var(--vermilion);
     color: #FFFFFF;
     display: inline-flex;
     align-items: center;
@@ -654,32 +777,23 @@
   }
   .video-fold[open] .video-chev {
     transform: rotate(180deg);
-    color: var(--accent);
+    color: var(--vermilion);
   }
-  .video-body {
-    padding: 0 12px 12px;
-  }
+  .video-body { padding: 0 12px 12px; }
   .video-wrap {
     position: relative;
     width: 100%;
     aspect-ratio: 16 / 9;
-    border-radius: 11px;
+    border-radius: 6px;
     overflow: hidden;
     background: #000;
     border: 1px solid var(--border);
   }
-  .video-wrap.vertical {
-    aspect-ratio: 9 / 16;
-    max-width: 320px;
-    margin-inline: auto;
-  }
-  .video-wrap iframe,
-  .video-wrap video {
+  .video-wrap iframe {
     width: 100%;
     height: 100%;
     border: 0;
     display: block;
-    object-fit: cover;
   }
   .video-caption {
     font-size: 0.79rem;
@@ -687,7 +801,7 @@
     margin-top: 8px;
   }
 
-  /* Day Selector Pills */
+  /* Japanese Chapter Day Selector */
   .day-pills {
     display: flex;
     gap: 8px;
@@ -702,20 +816,21 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 9px 15px;
-    min-height: 42px;
-    border-radius: 999px;
-    border: 1px solid var(--border);
+    padding: 9px 14px;
+    min-height: 44px;
+    border-radius: 6px;
+    border: 1px solid var(--border-strong);
     background: var(--surface);
     color: var(--text);
-    font-size: 0.85rem;
+    font-family: var(--font-serif);
+    font-size: 0.87rem;
     font-weight: 700;
-    font-family: inherit;
+    letter-spacing: 0.5px;
     cursor: pointer;
     box-shadow: var(--shadow-sm);
-    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
   }
-  .day-pill:hover { border-color: var(--border-strong); background: var(--surface-2); }
+  .day-pill:hover { background: var(--surface-2); }
   .day-pill.active {
     background: var(--accent);
     color: var(--on-accent);
@@ -723,34 +838,35 @@
   }
   .day-pill .sub-d {
     font-family: var(--font-mono);
-    font-size: 0.76rem;
-    opacity: 0.82;
+    font-size: 0.75rem;
+    opacity: 0.84;
   }
 
-  /* Timeline */
+  /* Timeline (日式行程軸) */
   .day-content { display: none; }
   .day-content.active {
     display: block;
-    animation: fadeUp 0.2s var(--ease);
+    animation: fadeUp 0.22s var(--ease);
   }
   .tl-item {
     position: relative;
     padding-left: 22px;
-    padding-bottom: 20px;
-    border-left: 2px solid var(--border);
+    padding-bottom: 22px;
+    border-left: 1.5px solid var(--border-strong);
     margin-left: 7px;
   }
   .tl-item:last-child { border-left-color: transparent; padding-bottom: 4px; }
+  /* Diamond Japanese node marker */
   .tl-dot {
     position: absolute;
-    left: -8px;
-    top: 3px;
-    width: 14px;
-    height: 14px;
-    border-radius: 50%;
-    background: var(--accent);
-    border: 3px solid var(--surface);
-    box-shadow: 0 0 0 2px var(--accent-soft);
+    left: -6px;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    transform: rotate(45deg);
+    background: var(--vermilion);
+    border: 2px solid var(--surface);
+    box-shadow: 0 0 0 1px var(--vermilion);
   }
   .tl-time {
     display: inline-block;
@@ -758,14 +874,17 @@
     font-size: 0.78rem;
     font-weight: 700;
     color: var(--accent);
-    background: var(--accent-soft);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
     padding: 2px 9px;
-    border-radius: 6px;
+    border-radius: 4px;
     margin-bottom: 6px;
   }
   .tl-title {
-    font-size: 1rem;
+    font-family: var(--font-serif);
+    font-size: 1.03rem;
     font-weight: 800;
+    letter-spacing: 0.4px;
     margin-bottom: 5px;
     color: var(--text);
   }
@@ -782,30 +901,30 @@
   .planb-box {
     margin-top: 12px;
     padding: 12px 14px;
-    border-radius: 12px;
+    border-radius: 7px;
     font-size: 0.87rem;
-    line-height: 1.58;
+    line-height: 1.62;
   }
   .note-box {
-    background: var(--amber-soft);
-    color: var(--amber);
-    border: 1px solid var(--amber-border);
+    background: var(--gold-soft);
+    color: var(--gold);
+    border: 1px solid var(--gold-border);
     font-weight: 600;
   }
   .ok-box {
-    background: var(--ok-soft);
-    color: var(--ok);
-    border: 1px solid var(--ok-border);
+    background: var(--pine-soft);
+    color: var(--pine);
+    border: 1px solid var(--pine-border);
     font-weight: 600;
   }
   .planb-box {
     background: var(--surface-2);
     border: 1px solid var(--border);
-    border-left: 4px solid var(--accent);
+    border-left: 3.5px solid var(--vermilion);
     color: var(--text);
   }
 
-  /* Flashcards */
+  /* Flashcards (和風指差旅卡) */
   .fc-filter {
     display: flex;
     gap: 8px;
@@ -817,19 +936,21 @@
   .fc-card {
     background: var(--surface);
     border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
     border-radius: var(--radius-card);
-    padding: 16px;
+    padding: 15px 16px;
     margin-bottom: 12px;
     box-shadow: var(--shadow);
     cursor: pointer;
-    transition: border-color 0.15s ease, background-color 0.15s ease;
+    transition: border-color 0.14s ease, background-color 0.14s ease;
     width: 100%;
     text-align: left;
     color: inherit;
     font-family: inherit;
     display: block;
   }
-  .fc-card:hover { border-color: var(--accent); }
+  .fc-card.priority { border-left-color: var(--vermilion); }
+  .fc-card:hover { border-color: var(--vermilion); }
   .fc-card:active { opacity: 0.85; }
   .fc-header {
     display: flex;
@@ -838,14 +959,16 @@
     gap: 8px;
   }
   .fc-title-text {
-    font-size: 0.96rem;
+    font-family: var(--font-serif);
+    font-size: 0.99rem;
     font-weight: 800;
     color: var(--text);
   }
   .fc-num {
     font-family: var(--font-mono);
-    color: var(--accent);
-    margin-right: 4px;
+    color: var(--vermilion);
+    margin-right: 5px;
+    font-size: 0.86rem;
   }
   .fc-when {
     font-size: 0.8rem;
@@ -853,14 +976,16 @@
     margin-top: 4px;
   }
   .fc-jp-preview {
-    font-size: 1.04rem;
+    font-family: var(--font-serif);
+    font-size: 1.08rem;
     font-weight: 700;
     margin: 10px 0 6px;
-    line-height: 1.6;
+    line-height: 1.65;
     color: var(--text);
     background: var(--surface-2);
-    padding: 10px 12px;
-    border-radius: 10px;
+    border: 1px solid var(--border);
+    padding: 11px 13px;
+    border-radius: 6px;
   }
   .fc-zh {
     font-size: 0.87rem;
@@ -887,23 +1012,23 @@
     gap: 4px;
     font-size: 0.75rem;
     font-weight: 700;
-    color: var(--text-muted);
+    color: var(--vermilion);
   }
 
   /* Checklist + Progress Bar */
   .progress-track {
     width: 100%;
-    height: 8px;
+    height: 7px;
     background: var(--surface-2);
     border-radius: 999px;
     overflow: hidden;
-    margin: 4px 0 12px;
+    margin: 2px 0 10px;
     border: 1px solid var(--border);
   }
   .progress-fill {
     height: 100%;
     width: 0%;
-    background: linear-gradient(90deg, var(--accent), var(--ok));
+    background: linear-gradient(90deg, var(--vermilion), var(--pine));
     border-radius: 999px;
     transition: width 0.25s var(--ease);
   }
@@ -913,22 +1038,22 @@
     gap: 12px;
     padding: 12px 6px;
     min-height: 48px;
-    border-bottom: 1px solid var(--border);
+    border-bottom: 1px dashed var(--border);
     cursor: pointer;
-    border-radius: 8px;
+    border-radius: 6px;
     transition: background-color 0.12s ease;
   }
   .chk-item:hover { background: var(--surface-2); }
   .chk-item:last-child { border-bottom: none; }
   .chk-item input {
-    width: 22px;
-    height: 22px;
-    margin-top: 2px;
-    accent-color: var(--accent);
+    width: 21px;
+    height: 21px;
+    margin-top: 3px;
+    accent-color: var(--vermilion);
     flex-shrink: 0;
     cursor: pointer;
   }
-  .chk-text { font-size: 0.92rem; line-height: 1.5; }
+  .chk-text { font-size: 0.92rem; line-height: 1.55; }
   .chk-item.done .chk-text {
     text-decoration: line-through;
     color: var(--text-muted);
@@ -938,8 +1063,8 @@
   .food-meta {
     font-size: 0.89rem;
     color: var(--text-muted);
-    margin: 4px 0 10px;
-    line-height: 1.6;
+    margin: 2px 0 10px;
+    line-height: 1.65;
   }
 
   /* Prep List */
@@ -949,12 +1074,8 @@
     font-size: 0.91rem;
     color: var(--text-muted);
   }
-  .prep-list li {
-    margin-bottom: 10px;
-  }
-  .prep-list li strong {
-    color: var(--text);
-  }
+  .prep-list li { margin-bottom: 10px; }
+  .prep-list li strong { color: var(--text); }
 
   /* Table */
   .small-table {
@@ -971,32 +1092,34 @@
   }
   .small-table tr:last-child td { border-bottom: none; }
   .small-table th {
+    font-family: var(--font-serif);
     color: var(--text-muted);
     font-weight: 700;
-    font-size: 0.8rem;
+    font-size: 0.82rem;
   }
 
-  /* Floating Glassmorphic Bottom Navigation Dock */
+  /* Bottom Washi Navigation Bar (旅のしおり) */
   nav.bottom-nav {
     position: fixed;
-    bottom: calc(10px + env(safe-area-inset-bottom));
-    left: 50%;
-    transform: translateX(-50%);
-    width: calc(100% - 24px);
-    max-width: 680px;
+    bottom: 0;
+    left: 0;
+    right: 0;
     z-index: 50;
     background: var(--nav-bg);
-    backdrop-filter: blur(20px) saturate(180%);
-    -webkit-backdrop-filter: blur(20px) saturate(180%);
-    border: 1px solid var(--border);
-    border-radius: 22px;
-    box-shadow: var(--shadow-dock);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-top: 1px solid var(--border-strong);
+    padding: 4px 8px calc(6px + env(safe-area-inset-bottom));
+  }
+  .nav-inner {
+    max-width: 720px;
+    margin: 0 auto;
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    padding: 5px;
     gap: 2px;
   }
   .nav-btn {
+    position: relative;
     background: none;
     border: none;
     color: var(--text-muted);
@@ -1005,19 +1128,30 @@
     align-items: center;
     justify-content: center;
     gap: 3px;
-    font-size: 11.5px;
+    font-family: var(--font-serif);
+    font-size: 12px;
     font-weight: 700;
-    font-family: inherit;
+    letter-spacing: 0.6px;
     min-height: 50px;
     padding: 6px 2px;
-    border-radius: 16px;
+    border-radius: 8px;
     cursor: pointer;
-    transition: background-color 0.16s ease, color 0.16s ease;
+    transition: color 0.15s ease, background-color 0.15s ease;
   }
   .nav-btn:hover { color: var(--text); }
   .nav-btn.active {
-    background: var(--accent-soft);
-    color: var(--accent);
+    color: var(--vermilion);
+    background: var(--vermilion-soft);
+  }
+  .nav-btn.active::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 28%;
+    right: 28%;
+    height: 2.5px;
+    border-radius: 2px;
+    background: var(--vermilion);
   }
 
   /* Fullscreen High-Contrast Modal */
@@ -1025,8 +1159,8 @@
     position: fixed;
     inset: 0;
     z-index: 100;
-    background: rgba(6, 11, 20, 0.97);
-    color: #FFFFFF;
+    background: rgba(12, 15, 20, 0.97);
+    color: #F6F3EC;
     display: none;
     flex-direction: column;
     justify-content: space-between;
@@ -1049,10 +1183,10 @@
     gap: 8px;
   }
   .modal-size-btn {
-    background: rgba(255, 255, 255, 0.14);
-    color: #FFFFFF;
-    border: 1px solid rgba(255, 255, 255, 0.28);
-    border-radius: 10px;
+    background: rgba(246, 243, 236, 0.12);
+    color: #F6F3EC;
+    border: 1px solid rgba(246, 243, 236, 0.28);
+    border-radius: 6px;
     min-width: 44px;
     min-height: 44px;
     font-size: 14px;
@@ -1064,15 +1198,15 @@
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    background: rgba(255, 255, 255, 0.22);
+    background: var(--vermilion);
     color: #FFFFFF;
     border: none;
-    border-radius: 999px;
-    padding: 0 16px;
+    border-radius: 6px;
+    padding: 0 15px;
     min-height: 44px;
     font-size: 14px;
     font-weight: 700;
-    font-family: inherit;
+    font-family: var(--font-serif);
     cursor: pointer;
   }
   .modal-body {
@@ -1086,42 +1220,44 @@
     margin: 0 auto;
   }
   .modal-jp {
-    font-size: 1.8rem;
+    font-family: var(--font-serif);
+    font-size: 1.85rem;
     font-weight: 800;
-    line-height: 1.55;
-    letter-spacing: 0.5px;
+    line-height: 1.6;
+    letter-spacing: 0.8px;
     margin-bottom: 22px;
     word-break: break-word;
   }
   .modal-zh {
     font-size: 1.05rem;
-    color: #E2E8F0;
+    color: #E2DDD2;
     padding-top: 16px;
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    border-top: 1px solid rgba(246, 243, 236, 0.2);
   }
   .modal-speak {
     margin-top: 16px;
-    background: rgba(96, 165, 250, 0.16);
-    border: 1px solid rgba(96, 165, 250, 0.36);
-    border-radius: 14px;
+    background: rgba(181, 56, 42, 0.2);
+    border: 1px solid rgba(229, 106, 92, 0.45);
+    border-radius: 8px;
     padding: 13px 16px;
     font-size: 0.98rem;
-    color: #BFDBFE;
+    color: #FFDCD7;
   }
 
-  /* Toast Notification */
+  /* Toast */
   .toast {
     position: fixed;
     top: calc(18px + env(safe-area-inset-top));
     left: 50%;
-    transform: translate(-50%, -16px);
-    background: #0F172A;
-    color: #FFFFFF;
+    transform: translate(-50%, -14px);
+    background: #1F1D1A;
+    color: #FCFBF7;
+    border: 1px solid rgba(246, 243, 236, 0.2);
     padding: 10px 18px;
-    border-radius: 999px;
+    border-radius: 6px;
     font-size: 0.85rem;
     font-weight: 700;
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.3);
     opacity: 0;
     pointer-events: none;
     z-index: 200;
@@ -1132,15 +1268,14 @@
     transform: translate(-50%, 0);
   }
 
-  /* Larger screens */
   @media (min-width: 640px) {
     .flight-grid { grid-template-columns: 1fr 1fr; }
     main { padding: 20px 24px 30px; }
   }
 
-  /* Reduced motion accessibility */
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; transition: none; }
+    .flake { animation: none !important; display: none; }
     *, *::before, *::after {
       animation-duration: 0.01ms !important;
       animation-iteration-count: 1 !important;
@@ -1151,7 +1286,7 @@
 </head>
 <body>
 
-<!-- Reusable Lucide-style SVG Icon Sprite -->
+<!-- Reusable SVG Icon Sprite -->
 <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
   <defs>
     <symbol id="ico-snowflake" viewBox="0 0 24 24"><line x1="2" y1="12" x2="22" y2="12"/><line x1="12" y1="2" x2="12" y2="22"/><path d="m20 16-4-4 4-4"/><path d="m4 8 4 4-4 4"/><path d="m16 4-4 4-4-4"/><path d="m8 20 4-4 4 4"/></symbol>
@@ -1160,7 +1295,6 @@
     <symbol id="ico-type" viewBox="0 0 24 24"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></symbol>
     <symbol id="ico-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
     <symbol id="ico-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
-    <symbol id="ico-building" viewBox="0 0 24 24"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></symbol>
     <symbol id="ico-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
     <symbol id="ico-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
     <symbol id="ico-maximize" viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></symbol>
@@ -1175,7 +1309,6 @@
     <symbol id="ico-check-square" viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></symbol>
     <symbol id="ico-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
     <symbol id="ico-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
-    <symbol id="ico-volume" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></symbol>
   </defs>
 </svg>
 
@@ -1185,23 +1318,21 @@
   <div class="header-inner">
     <div class="header-top">
       <div class="brand-wrap">
-        <div class="brand-mark" aria-hidden="true">
-          <svg class="svg-ico md"><use href="#ico-snowflake"/></svg>
-        </div>
+        <div class="hanko-mark" aria-hidden="true">信州</div>
         <div style="min-width:0">
-          <div class="brand-title">2027 信州雪國獨旅手冊</div>
-          <div class="brand-sub">劉建欣｜2/7(日)–2/11(四) 5天4夜最終版</div>
+          <div class="brand-title">信州雪國 ‧ 冬紀行旅帖</div>
+          <div class="brand-sub">劉建欣｜2027/2/7(日)–2/11(四) 五日獨旅最終版</div>
         </div>
       </div>
-      <button class="theme-btn" id="themeToggle" onclick="toggleTheme()" aria-label="切換深淺色主題">
+      <button class="theme-btn" id="themeToggle" onclick="toggleTheme()" aria-label="切換雪夜與雪晝主題">
         <svg class="svg-ico" id="themeIco" aria-hidden="true"><use href="#ico-moon"/></svg>
-        <span id="themeText">夜間</span>
+        <span id="themeText">雪夜</span>
       </button>
     </div>
     <div class="font-bar">
       <span class="font-label">
         <svg class="svg-ico" aria-hidden="true"><use href="#ico-type"/></svg>
-        字體大小
+        文字大小
       </span>
       <div class="font-btns" id="fontBtns" role="group" aria-label="調整字體大小">
         <button class="font-pill" data-size="14.5" onclick="setFontSize(14.5)">小</button>
@@ -1216,21 +1347,42 @@
 <main>
   <!-- ==================== TAB 1: 總覽 ==================== -->
   <section id="tab-overview" class="tab-panel active">
-    <div class="hero-banner">
-      <svg class="hero-mountains" viewBox="0 0 260 120" fill="none" aria-hidden="true">
-        <path d="M10 120L85 32L142 94L185 45L255 120H10Z" fill="white"/>
-        <path d="M85 32L68 55L82 50L95 62L106 54L85 32Z" fill="#93C5FD"/>
-      </svg>
-      <div class="hero-kicker">
-        <svg class="svg-ico" style="width:13px;height:13px" aria-hidden="true"><use href="#ico-snowflake"/></svg>
-        SHINSHU WINTER SOLO · 2027
+    <div class="yukiguni-hero">
+      <div class="snow-layer" aria-hidden="true">
+        <span class="flake"></span><span class="flake"></span><span class="flake"></span><span class="flake"></span>
+        <span class="flake"></span><span class="flake"></span><span class="flake"></span><span class="flake"></span>
       </div>
-      <h1 class="hero-title">信州雪國五日行旅</h1>
-      <p class="hero-route">長野善光寺 · 戶隱巨杉雪道 · 澀溫泉與雪猴 · 松本城夜光雕 · 東京押上</p>
-      <div class="hero-stats">
-        <span class="hero-chip">2027/02/07 – 02/11</span>
-        <span class="hero-chip" id="countdownBadge">5天4夜獨旅</span>
-        <span class="hero-chip">星宇台中直飛</span>
+      <!-- Japanese Sumi-e Snow Mountains & Torii Gate Silhouette -->
+      <svg class="hero-art" viewBox="0 0 600 100" preserveAspectRatio="none" fill="none" aria-hidden="true">
+        <path d="M0 100 L95 42 L178 82 L275 26 L365 78 L455 38 L540 80 L600 54 L600 100 Z" fill="#FFFFFF" fill-opacity="0.32"/>
+        <path d="M0 100 L60 66 L150 92 L248 48 L332 88 L430 56 L525 90 L600 72 L600 100 Z" fill="#FFFFFF" fill-opacity="0.5"/>
+        <!-- Minimalist Shinto Torii Silhouette -->
+        <g transform="translate(476, 38)" fill="#FFFFFF" fill-opacity="0.85">
+          <path d="M0 4 Q22 -1 44 4 L42 8 Q22 4 2 8 Z"/>
+          <rect x="6" y="13" width="32" height="3"/>
+          <rect x="11" y="7" width="4" height="38"/>
+          <rect x="29" y="7" width="4" height="38"/>
+        </g>
+      </svg>
+
+      <div class="hero-layout">
+        <div class="hero-left">
+          <div class="hero-kicker">
+            <svg class="svg-ico" style="width:13px;height:13px" aria-hidden="true"><use href="#ico-snowflake"/></svg>
+            二〇二七年 ‧ 如月雪見
+          </div>
+          <h1 class="hero-title">信州雪國獨旅手冊</h1>
+          <p class="hero-route">善光寺晨光 ‧ 戶隱巨杉雪道 ‧ 澀溫泉湯煙 ‧ 地獄谷雪猴 ‧ 松本城冬夜光雕</p>
+          <div class="hero-stats">
+            <span class="hero-chip stamp" id="countdownBadge">五天四夜</span>
+            <span class="hero-chip">2/7 – 2/11</span>
+            <span class="hero-chip">星宇台中直飛</span>
+          </div>
+        </div>
+        <div class="hero-vertical" aria-hidden="true">
+          <div class="v-text">信州冬紀行</div>
+          <div class="hero-seal">雪國</div>
+        </div>
       </div>
     </div>
 
@@ -1238,7 +1390,7 @@
       <div class="card-title">
         <span class="card-title-left">
           <span class="title-ico" aria-hidden="true"><svg class="svg-ico"><use href="#ico-plane"/></svg></span>
-          <span>星宇航空直飛班機</span>
+          <span>星宇航空直飛乘車券</span>
         </span>
         <button class="pnr-btn" onclick="copyText('DSIAEO', '訂位代號 DSIAEO 已複製')" aria-label="複製星宇訂位代號 DSIAEO">
           <span>DSIAEO</span>
@@ -1248,7 +1400,7 @@
       <div class="flight-grid">
         <div class="flight-leg">
           <div class="flight-top">
-            <span class="flight-date">去程｜2027/02/07（日）</span>
+            <span class="flight-date">去程 ‧ 2027/02/07（日）</span>
             <span class="flight-no">STARLUX JX314</span>
           </div>
           <div class="flight-route">
@@ -1271,7 +1423,7 @@
         </div>
         <div class="flight-leg">
           <div class="flight-top">
-            <span class="flight-date">回程｜2027/02/11（四）</span>
+            <span class="flight-date">回程 ‧ 2027/02/11（四）</span>
             <span class="flight-no">STARLUX JX315</span>
           </div>
           <div class="flight-route">
@@ -1296,8 +1448,8 @@
     </div>
 
     <div class="section-label">
-      <svg class="svg-ico" aria-hidden="true"><use href="#ico-building"/></svg>
-      <span>住宿總表（一鍵導航／撥號／給司機看）</span>
+      <span class="section-num">宿所</span>
+      <span>宿泊御案内（導航／撥號／給司機看）</span>
     </div>
 
     <div class="card stay-indigo">
@@ -1327,7 +1479,7 @@
     <div class="card stay-amber">
       <div class="card-title">
         <span>澀飯店 (Shibu Hotel)</span>
-        <span class="badge amber">Day 2</span>
+        <span class="badge amber">Day 2 ‧ 湯宿</span>
       </div>
       <div class="info-block">
         <div><strong>入住：</strong>2/8(一) 15:00（已改期重訂完成）</div>
@@ -1394,11 +1546,11 @@
   <!-- ==================== TAB 2: 行程 ==================== -->
   <section id="tab-itinerary" class="tab-panel">
     <div class="day-pills" role="tablist" aria-label="行程日期切換">
-      <button class="day-pill active" role="tab" aria-selected="true" onclick="selectDay(1, this)"><span>Day 1</span><span class="sub-d">2/7</span></button>
-      <button class="day-pill" role="tab" aria-selected="false" onclick="selectDay(2, this)"><span>Day 2</span><span class="sub-d">2/8</span></button>
-      <button class="day-pill" role="tab" aria-selected="false" onclick="selectDay(3, this)"><span>Day 3</span><span class="sub-d">2/9</span></button>
-      <button class="day-pill" role="tab" aria-selected="false" onclick="selectDay(4, this)"><span>Day 4</span><span class="sub-d">2/10</span></button>
-      <button class="day-pill" role="tab" aria-selected="false" onclick="selectDay(5, this)"><span>Day 5</span><span class="sub-d">2/11</span></button>
+      <button class="day-pill active" role="tab" aria-selected="true" onclick="selectDay(1, this)"><span>初日</span><span class="sub-d">2/7</span></button>
+      <button class="day-pill" role="tab" aria-selected="false" onclick="selectDay(2, this)"><span>二日</span><span class="sub-d">2/8</span></button>
+      <button class="day-pill" role="tab" aria-selected="false" onclick="selectDay(3, this)"><span>三日</span><span class="sub-d">2/9</span></button>
+      <button class="day-pill" role="tab" aria-selected="false" onclick="selectDay(4, this)"><span>四日</span><span class="sub-d">2/10</span></button>
+      <button class="day-pill" role="tab" aria-selected="false" onclick="selectDay(5, this)"><span>最終日</span><span class="sub-d">2/11</span></button>
     </div>
 
     <!-- DAY 1 -->
@@ -1701,7 +1853,7 @@
   <!-- ==================== TAB 3: 美食 ==================== -->
   <section id="tab-food" class="tab-panel">
     <div class="section-label">
-      <svg class="svg-ico" aria-hidden="true"><use href="#ico-utensils"/></svg>
+      <span class="section-num">長野</span>
       <span>長野站＆善光寺周邊（Day 1 / 3 / 4）</span>
     </div>
     <div class="card">
@@ -1710,7 +1862,7 @@
       <div class="btn-row"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=草笛+MIDORI長野店" target="_blank" rel="noopener"><svg class="svg-ico" aria-hidden="true"><use href="#ico-map-pin"/></svg>Google Maps 導航</a></div>
     </div>
     <div class="card">
-      <div class="card-title"><span>みそ家 (Misoya)</span><span class="badge amber">全吧台・深夜</span></div>
+      <div class="card-title"><span>みそ家 (Misoya)</span><span class="badge amber">全吧台 ‧ 深夜</span></div>
       <div class="food-meta">長野站善光寺口步行 2 分｜超人氣信州味噌拉麵，Day 3 看完松本點燈回來暖胃首選。</div>
       <div class="btn-row"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=みそ家+長野" target="_blank" rel="noopener"><svg class="svg-ico" aria-hidden="true"><use href="#ico-map-pin"/></svg>Google Maps 導航</a></div>
     </div>
@@ -1720,13 +1872,13 @@
       <div class="btn-row"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=明治亭+長野駅店" target="_blank" rel="noopener"><svg class="svg-ico" aria-hidden="true"><use href="#ico-map-pin"/></svg>Google Maps 導航</a></div>
     </div>
     <div class="card">
-      <div class="card-title"><span>橫町カフェ（八幡屋礒五郎）</span><span class="badge ok">避寒咖啡</span></div>
+      <div class="card-title"><span>橫町カフェ（八幡屋礒五郎）</span><span class="badge ok">避寒喫茶</span></div>
       <div class="food-meta">善光寺大門旁｜百年七味粉老店直營，Day 4 參拜完暖身喝熱飲。</div>
       <div class="btn-row"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=横町カフェ+八幡屋礒五郎" target="_blank" rel="noopener"><svg class="svg-ico" aria-hidden="true"><use href="#ico-map-pin"/></svg>Google Maps 導航</a></div>
     </div>
 
     <div class="section-label">
-      <svg class="svg-ico" aria-hidden="true"><use href="#ico-utensils"/></svg>
+      <span class="section-num">戶隱</span>
       <span>戶隱中社（Day 2 午餐）</span>
     </div>
     <div class="card">
@@ -1739,11 +1891,11 @@
     </div>
 
     <div class="section-label">
-      <svg class="svg-ico" aria-hidden="true"><use href="#ico-utensils"/></svg>
+      <span class="section-num">松本</span>
       <span>松本城周邊（Day 3 下午～晚）</span>
     </div>
     <div class="card">
-      <div class="card-title"><span>珈琲まるも (Coffee Marumo)</span><span class="badge ok">避寒咖啡</span></div>
+      <div class="card-title"><span>珈琲まるも (Coffee Marumo)</span><span class="badge ok">民藝喫茶</span></div>
       <div class="food-meta">女鳥羽川旁｜松本民藝家具老屋咖啡館，16:30 逛完天守閣後坐著等 18:00 點燈兼讓相機電池回溫。</div>
       <div class="btn-row"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=珈琲まるも+松本" target="_blank" rel="noopener"><svg class="svg-ico" aria-hidden="true"><use href="#ico-map-pin"/></svg>Google Maps 導航</a></div>
     </div>
@@ -1754,7 +1906,7 @@
     </div>
 
     <div class="section-label">
-      <svg class="svg-ico" aria-hidden="true"><use href="#ico-utensils"/></svg>
+      <span class="section-num">東京</span>
       <span>東京押上＆淺草（Day 4 晚 / Day 5 早）</span>
     </div>
     <div class="card">
@@ -1774,11 +1926,11 @@
     <div class="note-box" style="margin-top:0;margin-bottom:12px;">點擊任一張字卡，立即開啟「全螢幕高對比大字模式」直接秀給店員或司機看（全螢幕內亦可單獨再放大字體）！</div>
     <div class="fc-filter" id="fcFilter" role="tablist" aria-label="篩選字卡天數">
       <button class="day-pill active" onclick="filterCards('ALL', this)">全部 (12)</button>
-      <button class="day-pill" onclick="filterCards('Day 1', this)">Day 1</button>
-      <button class="day-pill" onclick="filterCards('Day 2', this)">Day 2</button>
-      <button class="day-pill" onclick="filterCards('Day 3', this)">Day 3</button>
-      <button class="day-pill" onclick="filterCards('Day 4', this)">Day 4</button>
-      <button class="day-pill" onclick="filterCards('Day 5', this)">Day 5</button>
+      <button class="day-pill" onclick="filterCards('Day 1', this)">初日</button>
+      <button class="day-pill" onclick="filterCards('Day 2', this)">二日</button>
+      <button class="day-pill" onclick="filterCards('Day 3', this)">三日</button>
+      <button class="day-pill" onclick="filterCards('Day 4', this)">四日</button>
+      <button class="day-pill" onclick="filterCards('Day 5', this)">最終日</button>
     </div>
     <div id="flashcardsContainer"></div>
   </section>
@@ -1816,34 +1968,36 @@
   </section>
 </main>
 
-<!-- Floating Bottom Navigation Dock -->
+<!-- Bottom Washi Navigation Bar -->
 <nav class="bottom-nav" aria-label="主導覽列">
-  <button class="nav-btn active" onclick="switchTab('overview', this)" aria-current="page">
-    <svg class="svg-ico lg" aria-hidden="true"><use href="#ico-compass"/></svg>
-    <span>總覽</span>
-  </button>
-  <button class="nav-btn" onclick="switchTab('itinerary', this)">
-    <svg class="svg-ico lg" aria-hidden="true"><use href="#ico-calendar"/></svg>
-    <span>行程</span>
-  </button>
-  <button class="nav-btn" onclick="switchTab('food', this)">
-    <svg class="svg-ico lg" aria-hidden="true"><use href="#ico-utensils"/></svg>
-    <span>美食</span>
-  </button>
-  <button class="nav-btn" onclick="switchTab('cards', this)">
-    <svg class="svg-ico lg" aria-hidden="true"><use href="#ico-message"/></svg>
-    <span>字卡</span>
-  </button>
-  <button class="nav-btn" onclick="switchTab('prep', this)">
-    <svg class="svg-ico lg" aria-hidden="true"><use href="#ico-camera"/></svg>
-    <span>裝備</span>
-  </button>
+  <div class="nav-inner">
+    <button class="nav-btn active" onclick="switchTab('overview', this)" aria-current="page">
+      <svg class="svg-ico lg" aria-hidden="true"><use href="#ico-compass"/></svg>
+      <span>總覽</span>
+    </button>
+    <button class="nav-btn" onclick="switchTab('itinerary', this)">
+      <svg class="svg-ico lg" aria-hidden="true"><use href="#ico-calendar"/></svg>
+      <span>行程</span>
+    </button>
+    <button class="nav-btn" onclick="switchTab('food', this)">
+      <svg class="svg-ico lg" aria-hidden="true"><use href="#ico-utensils"/></svg>
+      <span>食事</span>
+    </button>
+    <button class="nav-btn" onclick="switchTab('cards', this)">
+      <svg class="svg-ico lg" aria-hidden="true"><use href="#ico-message"/></svg>
+      <span>字卡</span>
+    </button>
+    <button class="nav-btn" onclick="switchTab('prep', this)">
+      <svg class="svg-ico lg" aria-hidden="true"><use href="#ico-camera"/></svg>
+      <span>裝備</span>
+    </button>
+  </div>
 </nav>
 
 <!-- Fullscreen Display Modal -->
 <div class="modal-overlay" id="displayModal" role="dialog" aria-modal="true" aria-labelledby="modalTag" onclick="if(event.target===this) closeModal()">
   <div class="modal-top">
-    <span class="badge" id="modalTag" style="background:rgba(255,255,255,0.18);color:#fff;font-size:0.84rem;padding:6px 13px;">情境</span>
+    <span class="badge" id="modalTag" style="background:rgba(246,243,236,0.16);color:#F6F3EC;font-size:0.84rem;padding:6px 12px;">情境</span>
     <div class="modal-controls">
       <button class="modal-size-btn" onclick="adjustModalFont(-0.2)" aria-label="縮小文字">A-</button>
       <button class="modal-size-btn" onclick="adjustModalFont(0.2)" aria-label="放大文字">A+</button>
@@ -1857,7 +2011,7 @@
     <div class="modal-zh" id="modalZh"></div>
     <div class="modal-speak" id="modalSpeak"></div>
   </div>
-  <div style="text-align:center;font-size:0.82rem;color:#94A3B8;">可將手機直接遞給對方閱讀</div>
+  <div style="text-align:center;font-size:0.82rem;color:#ABA396;font-family:var(--font-serif);letter-spacing:1px;">可將手機直接遞給對方閱讀</div>
 </div>
 
 <script>
@@ -1877,7 +2031,7 @@ const CHECKLIST_ITEMS = [
   "[裝備] 輕裝過夜小背包（Day 2 帶去澀溫泉用）＋ iPhone Suica 儲值"
 ];
 
-let modalJpRem = 1.8;
+let modalJpRem = 1.85;
 let toastTimer = null;
 
 function showToast(msg) {
@@ -1937,23 +2091,26 @@ function selectDay(dayNum, btn) {
 function renderFlashcards(filterDay) {
   const box = document.getElementById('flashcardsContainer');
   const list = filterDay === 'ALL' ? FLASHCARDS : FLASHCARDS.filter(c => c.day === filterDay);
-  box.innerHTML = list.map(c => `
-    <button type="button" class="fc-card" onclick="openCardModal(${c.id})">
-      <div class="fc-header">
-        <strong class="fc-title-text"><span class="fc-num">#${String(c.id).padStart(2, '0')}</span>${c.title}</strong>
-        <span class="badge ${c.tag==='關鍵'||c.tag==='防呆'?'danger':''}">${c.day} · ${c.tag}</span>
-      </div>
-      <div class="fc-when">時機：${c.when}</div>
-      <div class="fc-jp-preview">${c.jp_display}</div>
-      <div class="fc-zh">${c.zh}</div>
-      <div class="fc-footer">
-        <span class="fc-speak">開口說：${c.speak_jp} <span style="font-weight:400;opacity:0.85;">(${c.romaji})</span></span>
-        <span class="fc-expand-hint">
-          <svg class="svg-ico" style="width:13px;height:13px" aria-hidden="true"><use href="#ico-maximize"/></svg>全螢幕出示
-        </span>
-      </div>
-    </button>
-  `).join('');
+  box.innerHTML = list.map(c => {
+    const isPriority = c.tag === '關鍵' || c.tag === '防呆';
+    return `
+      <button type="button" class="fc-card ${isPriority ? 'priority' : ''}" onclick="openCardModal(${c.id})">
+        <div class="fc-header">
+          <strong class="fc-title-text"><span class="fc-num">#${String(c.id).padStart(2, '0')}</span>${c.title}</strong>
+          <span class="badge ${isPriority ? 'danger' : ''}">${c.day} ‧ ${c.tag}</span>
+        </div>
+        <div class="fc-when">時機：${c.when}</div>
+        <div class="fc-jp-preview">${c.jp_display}</div>
+        <div class="fc-zh">${c.zh}</div>
+        <div class="fc-footer">
+          <span class="fc-speak">開口說：${c.speak_jp} <span style="font-weight:400;opacity:0.85;">(${c.romaji})</span></span>
+          <span class="fc-expand-hint">
+            <svg class="svg-ico" style="width:13px;height:13px" aria-hidden="true"><use href="#ico-maximize"/></svg>全螢幕出示
+          </span>
+        </div>
+      </button>
+    `;
+  }).join('');
 }
 
 function filterCards(day, btn) {
@@ -1965,11 +2122,11 @@ function filterCards(day, btn) {
 function openCardModal(id) {
   const c = FLASHCARDS.find(x => x.id === id);
   if (!c) return;
-  openModal(c.day + ' · ' + c.title, c.jp_display, c.zh, '開口練習：' + c.speak_jp + ' (' + c.romaji + ')');
+  openModal(c.day + ' ‧ ' + c.title, c.jp_display, c.zh, '開口練習：' + c.speak_jp + ' (' + c.romaji + ')');
 }
 
 function openModal(tag, jp, zh, speak) {
-  modalJpRem = 1.8;
+  modalJpRem = 1.85;
   document.getElementById('modalJp').style.fontSize = modalJpRem + 'rem';
   document.getElementById('modalTag').textContent = tag;
   document.getElementById('modalJp').innerText = jp;
@@ -1991,7 +2148,7 @@ document.addEventListener('keydown', (e) => {
 });
 
 function updateThemeUI(isDark) {
-  document.getElementById('themeText').textContent = isDark ? '日間' : '夜間';
+  document.getElementById('themeText').textContent = isDark ? '雪晝' : '雪夜';
   document.getElementById('themeIco').innerHTML = isDark
     ? '<use href="#ico-sun"/>'
     : '<use href="#ico-moon"/>';
@@ -2048,11 +2205,11 @@ function initCountdown() {
   const diffDays = Math.ceil((depart - now) / (1000 * 60 * 60 * 24));
   const el = document.getElementById('countdownBadge');
   if (diffDays > 0) {
-    el.textContent = '距離出發 ' + diffDays + ' 天';
+    el.textContent = '距出發 ' + diffDays + ' 日';
   } else if (diffDays >= -4) {
-    el.textContent = '旅途進行中 · Day ' + (1 - diffDays);
+    el.textContent = '旅途第 ' + (1 - diffDays) + ' 日';
   } else {
-    el.textContent = '5天4夜獨旅';
+    el.textContent = '五天四夜';
   }
 }
 
