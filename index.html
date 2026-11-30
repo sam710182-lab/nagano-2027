@@ -5,79 +5,87 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#ECF2F6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F4EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121114" media="(prefers-color-scheme: dark)">
 <title>2027 信州雪國獨旅手冊｜葛飾北齋藍摺旅帖</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&family=Shippori+Mincho:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    /* 日間雪晝：北齋藍摺繪 × 溫潤和紙 × 冰霧淡藍 × 鳥居朱印 */
-    --bg: #EEF3F6;
-    --surface: #FCFCFA;
-    --surface-2: #E7EFF4;
-    --surface-hover: #DCE7EF;
-    --text: #16222E;
-    --text-muted: #4A5F72;
-    --border: #C8D6E1;
-    --border-strong: #A2B9CB;
-    --accent: #1C4F78;        /* 北齋藍 (Hokusai Prussian Blue) */
-    --accent-light: #276696;
-    --accent-soft: #E3EFF8;
-    --ice: #5A9BC0;           /* 淡冰川藍 */
-    --on-accent: #FCFCFA;
-    --vermilion: #C03D2E;     /* 鳥居朱紅・木版落款印 */
-    --vermilion-soft: #FBEDE9;
-    --vermilion-border: #E8C0B9;
-    --gold: #8D5F1D;          /* 湯宿燈火金 */
-    --gold-soft: #FBF3E4;
-    --gold-border: #E6CFA9;
-    --pine: #1F5B49;          /* 雪松藍綠 */
-    --pine-soft: #E5F3EE;
-    --pine-border: #B5DACB;
-    --nav-bg: rgba(238, 243, 246, 0.93);
-    --shadow-sm: 0 1px 2px rgba(22, 34, 46, 0.05);
-    --shadow: 0 4px 16px rgba(22, 34, 46, 0.07), 0 1px 2px rgba(22, 34, 46, 0.04);
-    --ring: #C03D2E;
+    /* 雪晝：柔和暖白宣紙材質 × 北齋藍摺繪 × 鳥居朱印 */
+    --bg: #F4EFE6;
+    --bg-ambient: radial-gradient(ellipse 95% 42% at 50% 0%, rgba(255, 252, 246, 0.85), rgba(235, 227, 213, 0.28) 70%, transparent 100%);
+    --surface: #FBF9F4;
+    --surface-2: #EFE9DC;
+    --surface-hover: #E6DEC9;
+    --text: #1E242B;
+    --text-muted: #5C574F;
+    --border: #DED5C6;
+    --border-strong: #C8BCA8;
+    --accent: #1E4E75;        /* 北齋藍 (Hokusai Prussian Blue) */
+    --accent-light: #2A6492;
+    --accent-soft: #E8F0F6;
+    --ice: #5B97BA;
+    --on-accent: #FBF9F4;
+    --vermilion: #BC3D2E;     /* 鳥居朱紅・木版落款印 */
+    --vermilion-soft: #FAEDE9;
+    --vermilion-border: #E6C1BA;
+    --gold: #8A5E1E;          /* 湯宿燈火金 */
+    --gold-soft: #FAF1DF;
+    --gold-border: #E5CFA8;
+    --pine: #215948;          /* 雪松藍綠 */
+    --pine-soft: #E7F2ED;
+    --pine-border: #B9D8CB;
+    --nav-bg: rgba(244, 239, 230, 0.92);
+    --shadow-sm: 0 1px 2px rgba(42, 36, 28, 0.05);
+    --shadow: 0 4px 16px rgba(42, 36, 28, 0.06), 0 1px 2px rgba(42, 36, 28, 0.04);
+    --card-rim: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+    --ring: #BC3D2E;
     --radius-card: 10px;
     --radius-sm: 7px;
     --font-sans: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "PingFang TC", "Hiragino Sans", "Microsoft JhengHei", sans-serif;
     --font-serif: "Shippori Mincho", "Noto Serif TC", "Hiragino Mincho ProN", Georgia, serif;
     --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
-    --pattern-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%231C4F78' stroke-opacity='0.055' stroke-width='1'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='16' r='26'/%3E%3Ccircle cx='0' cy='16' r='19'/%3E%3Ccircle cx='0' cy='16' r='12'/%3E%3Ccircle cx='64' cy='16' r='26'/%3E%3Ccircle cx='64' cy='16' r='19'/%3E%3Ccircle cx='64' cy='16' r='12'/%3E%3C/g%3E%3C/svg%3E");
+    /* 柔和手工宣紙纖維材質（feTurbulence 紙紋 + 細微長纖維絲） */
+    --pattern-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23p)' opacity='0.045'/%3E%3Cg stroke='%238C7B65' stroke-opacity='0.065' stroke-width='0.75' fill='none' stroke-linecap='round'%3E%3Cpath d='M18 34 Q36 29 52 36'/%3E%3Cpath d='M132 22 Q148 27 166 20'/%3E%3Cpath d='M74 96 Q92 91 108 98'/%3E%3Cpath d='M178 124 Q194 118 208 126'/%3E%3Cpath d='M26 168 Q45 174 62 166'/%3E%3Cpath d='M118 188 Q138 182 154 190'/%3E%3C/g%3E%3C/svg%3E");
   }
 
   [data-theme="dark"] {
-    /* 雪夜版：溫潤墨炭灰主調（大幅降低藍色占比），僅以淡霧冰藍與暖朱點綴 */
-    --bg: #121316;
-    --surface: #1A1C20;
-    --surface-2: #23262C;
-    --surface-hover: #2C3038;
-    --text: #F2F1EC;
-    --text-muted: #A6AAB3;
-    --border: #2E323A;
-    --border-strong: #414652;
-    --accent: #8AB4CF;        /* 淡霧冰月藍（低飽和克制點綴） */
-    --accent-light: #A5C8DF;
-    --accent-soft: rgba(138, 180, 207, 0.13);
-    --ice: #6C98B5;
-    --on-accent: #121316;
-    --vermilion: #E06D60;     /* 暖燈朱紅 */
-    --vermilion-soft: rgba(224, 109, 96, 0.14);
-    --vermilion-border: rgba(224, 109, 96, 0.34);
-    --gold: #DFB878;          /* 溫泉紙燈暖金 */
-    --gold-soft: rgba(223, 184, 120, 0.12);
-    --gold-border: rgba(223, 184, 120, 0.28);
-    --pine: #7CBFA3;          /* 雪松淡綠 */
-    --pine-soft: rgba(124, 191, 163, 0.12);
-    --pine-border: rgba(124, 191, 163, 0.28);
-    --nav-bg: rgba(18, 19, 22, 0.93);
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.32);
-    --shadow: 0 6px 22px rgba(0, 0, 0, 0.44);
-    --ring: #8AB4CF;
-    --pattern-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%23E5E7EB' stroke-opacity='0.032' stroke-width='1'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='16' r='26'/%3E%3Ccircle cx='0' cy='16' r='19'/%3E%3Ccircle cx='0' cy='16' r='12'/%3E%3Ccircle cx='64' cy='16' r='26'/%3E%3Ccircle cx='64' cy='16' r='19'/%3E%3Ccircle cx='64' cy='16' r='12'/%3E%3C/g%3E%3C/svg%3E");
+    /* 雪夜模式：靜謐深冬墨夜 × 一絲絲溫泉障子暖燈微光 */
+    --bg: #121114;
+    --bg-ambient:
+      radial-gradient(ellipse 82% 38% at 50% -4%, rgba(226, 174, 104, 0.115), rgba(188, 126, 70, 0.035) 55%, transparent 78%),
+      radial-gradient(circle at 86% 88%, rgba(218, 152, 86, 0.055), transparent 46%);
+    --surface: #1A191C;
+    --surface-2: #242226;
+    --surface-hover: #2E2B30;
+    --text: #F4EFE6;
+    --text-muted: #B0A99E;
+    --border: #322F33;
+    --border-strong: #464147;
+    --accent: #E0B272;        /* 障子紙燈暖金（雪夜裡的一絲溫暖） */
+    --accent-light: #ECC68F;
+    --accent-soft: rgba(224, 178, 114, 0.13);
+    --ice: #8BB2CA;           /* 淡月雪藍（僅作冷暖平衡） */
+    --on-accent: #161310;
+    --vermilion: #E27162;     /* 暖爐朱紅 */
+    --vermilion-soft: rgba(226, 113, 98, 0.14);
+    --vermilion-border: rgba(226, 113, 98, 0.34);
+    --gold: #E4BC7C;          /* 溫潤燈火金 */
+    --gold-soft: rgba(228, 188, 124, 0.12);
+    --gold-border: rgba(228, 188, 124, 0.28);
+    --pine: #81C2A5;          /* 霜松溫綠 */
+    --pine-soft: rgba(129, 194, 165, 0.12);
+    --pine-border: rgba(129, 194, 165, 0.28);
+    --nav-bg: rgba(18, 17, 20, 0.93);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.34);
+    --shadow: 0 6px 24px rgba(0, 0, 0, 0.46);
+    --card-rim: inset 0 1px 0 rgba(242, 204, 148, 0.085);
+    --ring: #E0B272;
+    /* 暗夜微宣紙纖維質感 */
+    --pattern-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23p)' opacity='0.035'/%3E%3C/svg%3E");
   }
 
   html {
@@ -96,7 +104,8 @@
     padding: 0;
     font-family: var(--font-sans);
     background-color: var(--bg);
-    background-image: var(--pattern-url);
+    background-image: var(--bg-ambient), var(--pattern-url);
+    background-repeat: no-repeat, repeat;
     color: var(--text);
     font-size: 1rem;
     line-height: 1.66;
@@ -280,14 +289,14 @@
     border-radius: 12px;
     margin-bottom: 18px;
     border: 1.5px solid var(--border-strong);
-    box-shadow: var(--shadow);
+    box-shadow: var(--card-rim), var(--shadow);
   }
   .hero-art-frame {
     position: relative;
     width: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
-    background: #16324A;
+    background: #1B232B;
     border-bottom: 1.5px solid var(--border);
   }
   .hero-art-img {
@@ -299,7 +308,7 @@
   }
   [data-theme="dark"] .hero-art-img,
   [data-theme="dark"] .scene-banner-img {
-    filter: brightness(0.86) contrast(1.04);
+    filter: brightness(0.88) contrast(1.03) sepia(0.07);
   }
 
   /* Traditional Ukiyo-e Cartouche Plaque floating in top-right of artwork */
@@ -488,7 +497,7 @@
     border-radius: var(--radius-card);
     padding: 1.12rem;
     margin-bottom: 14px;
-    box-shadow: var(--shadow);
+    box-shadow: var(--card-rim), var(--shadow);
     position: relative;
   }
   .card.stay-indigo { border-top: 3px solid var(--accent); }
@@ -1261,12 +1270,12 @@
   }
   .modal-speak {
     margin-top: 16px;
-    background: rgba(138, 180, 207, 0.14);
-    border: 1px solid rgba(138, 180, 207, 0.36);
+    background: rgba(224, 178, 114, 0.14);
+    border: 1px solid rgba(224, 178, 114, 0.36);
     border-radius: 8px;
     padding: 13px 16px;
     font-size: 0.98rem;
-    color: #D5E8F5;
+    color: #F4DFBC;
   }
 
   /* Toast */
