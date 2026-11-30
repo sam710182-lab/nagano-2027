@@ -5,77 +5,82 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111419" media="(prefers-color-scheme: dark)">
-<title>2027 信州雪國獨旅手冊｜冬紀行旅帖</title>
+<meta name="theme-color" content="#14456E" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#081320" media="(prefers-color-scheme: dark)">
+<title>2027 信州雪國獨旅手冊｜浮世繪冰藍旅帖</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&family=Shippori+Mincho:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    /* 日本傳統色：胡粉和紙 × 墨色 × 勝色(鐵紺) × 鳥居朱印 × 戶隱杉綠 */
-    --bg: #F5F1E8;
-    --surface: #FCFBF7;
-    --surface-2: #EFEAE0;
-    --surface-hover: #E7E0D3;
-    --text: #1F1D1A;
-    --text-muted: #5C554B;
-    --border: #DDD4C5;
-    --border-strong: #C6B9A4;
-    --accent: #22384F;        /* 勝色・深冬藍染 */
-    --accent-light: #2E4B69;
-    --accent-soft: #E9EFF4;
-    --on-accent: #FCFBF7;
-    --vermilion: #B5382A;     /* 朱色・鳥居與落款印 */
-    --vermilion-soft: #FAECE9;
-    --vermilion-border: #E8C0BA;
-    --gold: #8A5D1E;          /* 檜木琥珀 */
-    --gold-soft: #FBF2E3;
-    --gold-border: #E8D2AB;
-    --pine: #26533D;          /* 戶隱巨杉常磐綠 */
-    --pine-soft: #E8F2EC;
-    --pine-border: #BBD7C6;
-    --nav-bg: rgba(245, 241, 232, 0.92);
-    --hero-bg: linear-gradient(168deg, #131E2B 0%, #1F3246 54%, #2E465E 100%);
-    --shadow-sm: 0 1px 2px rgba(31, 29, 26, 0.05);
-    --shadow: 0 3px 14px rgba(31, 29, 26, 0.06), 0 1px 2px rgba(31, 29, 26, 0.04);
-    --ring: #B5382A;
+    /* 浮世繪藍摺繪 (Aizuri-e)：廣重藍 × 冰川藍 × 霜雪白 × 鳥居朱紅 */
+    --bg: #EBF3F9;
+    --surface: #FAFCFE;
+    --surface-2: #E3EFF7;
+    --surface-hover: #D6E7F4;
+    --text: #0F2338;
+    --text-muted: #3D5B77;
+    --border: #BCD2E4;
+    --border-strong: #92B5D1;
+    --accent: #164C78;        /* 廣重藍 (Hiroshige Prussian Blue) */
+    --accent-light: #206396;
+    --accent-soft: #DFEEF9;
+    --ice: #489AC4;           /* 浮世繪冰藍 */
+    --on-accent: #FAFCFE;
+    --vermilion: #C23A2B;     /* 鳥居朱紅・木版落款印 */
+    --vermilion-soft: #FCECE9;
+    --vermilion-border: #EABFB9;
+    --gold: #8E5E1A;          /* 湯宿燈火金 */
+    --gold-soft: #FCF3E3;
+    --gold-border: #E8D0A7;
+    --pine: #1B5E4B;          /* 雪松藍綠 */
+    --pine-soft: #E3F4EE;
+    --pine-border: #B2DCCE;
+    --nav-bg: rgba(235, 243, 249, 0.92);
+    --hero-bg: linear-gradient(172deg, #0D2D4D 0%, #174B78 44%, #2B72A3 78%, #5CA6CE 100%);
+    --shadow-sm: 0 1px 2px rgba(15, 35, 56, 0.06);
+    --shadow: 0 4px 16px rgba(15, 35, 56, 0.08), 0 1px 2px rgba(15, 35, 56, 0.05);
+    --ring: #C23A2B;
     --radius-card: 10px;
     --radius-sm: 7px;
     --font-sans: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "PingFang TC", "Hiragino Sans", "Microsoft JhengHei", sans-serif;
     --font-serif: "Shippori Mincho", "Noto Serif TC", "Hiragino Mincho ProN", Georgia, serif;
     --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    /* Seigaiha (青海波) ice-blue SVG background pattern */
+    --pattern-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%23164C78' stroke-opacity='0.065' stroke-width='1'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='16' r='26'/%3E%3Ccircle cx='0' cy='16' r='19'/%3E%3Ccircle cx='0' cy='16' r='12'/%3E%3Ccircle cx='64' cy='16' r='26'/%3E%3Ccircle cx='64' cy='16' r='19'/%3E%3Ccircle cx='64' cy='16' r='12'/%3E%3C/g%3E%3C/svg%3E");
   }
 
   [data-theme="dark"] {
-    /* 雪夜墨色 × 溫泉暖紙燈 × 銀雪 */
-    --bg: #101318;
-    --surface: #171C23;
-    --surface-2: #202630;
-    --surface-hover: #29313E;
-    --text: #F2EEE6;
-    --text-muted: #ABA396;
-    --border: #2C3340;
-    --border-strong: #3E4859;
-    --accent: #B8CFE6;
-    --accent-light: #D4E4F4;
-    --accent-soft: rgba(184, 207, 230, 0.13);
-    --on-accent: #101318;
-    --vermilion: #E56A5C;
-    --vermilion-soft: rgba(229, 106, 92, 0.14);
-    --vermilion-border: rgba(229, 106, 92, 0.32);
-    --gold: #E2B46D;
-    --gold-soft: rgba(226, 180, 109, 0.13);
-    --gold-border: rgba(226, 180, 109, 0.3);
-    --pine: #7CC29E;
-    --pine-soft: rgba(124, 194, 158, 0.13);
-    --pine-border: rgba(124, 194, 158, 0.3);
-    --nav-bg: rgba(16, 19, 24, 0.92);
-    --hero-bg: linear-gradient(168deg, #0B111A 0%, #152333 55%, #1E3145 100%);
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
-    --shadow: 0 6px 22px rgba(0, 0, 0, 0.42);
-    --ring: #E56A5C;
+    /* 浮世繪月夜藍摺繪：深海藍 × 寒月冰藍 × 溫泉暖朱 */
+    --bg: #07121E;
+    --surface: #0E1F32;
+    --surface-2: #152B44;
+    --surface-hover: #1D3959;
+    --text: #ECF5FC;
+    --text-muted: #93B5D4;
+    --border: #22405F;
+    --border-strong: #325B84;
+    --accent: #6BC6EE;
+    --accent-light: #94D8F6;
+    --accent-soft: rgba(107, 198, 238, 0.14);
+    --ice: #388BB8;
+    --on-accent: #07121E;
+    --vermilion: #F07365;
+    --vermilion-soft: rgba(240, 115, 101, 0.15);
+    --vermilion-border: rgba(240, 115, 101, 0.34);
+    --gold: #F0C374;
+    --gold-soft: rgba(240, 195, 116, 0.13);
+    --gold-border: rgba(240, 195, 116, 0.3);
+    --pine: #6CD0B5;
+    --pine-soft: rgba(108, 208, 181, 0.13);
+    --pine-border: rgba(108, 208, 181, 0.3);
+    --nav-bg: rgba(7, 18, 30, 0.92);
+    --hero-bg: linear-gradient(172deg, #061424 0%, #0E2B48 48%, #1A4A73 82%, #2B6E9E 100%);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+    --ring: #6BC6EE;
+    --pattern-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%236BC6EE' stroke-opacity='0.06' stroke-width='1'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='16' r='26'/%3E%3Ccircle cx='0' cy='16' r='19'/%3E%3Ccircle cx='0' cy='16' r='12'/%3E%3Ccircle cx='64' cy='16' r='26'/%3E%3Ccircle cx='64' cy='16' r='19'/%3E%3Ccircle cx='64' cy='16' r='12'/%3E%3C/g%3E%3C/svg%3E");
   }
 
   html {
@@ -94,12 +99,7 @@
     padding: 0;
     font-family: var(--font-sans);
     background-color: var(--bg);
-    /* Subtle Japanese washi paper fiber texture via radial dot pattern */
-    background-image:
-      radial-gradient(rgba(120, 105, 85, 0.055) 1px, transparent 0),
-      radial-gradient(rgba(120, 105, 85, 0.035) 1px, transparent 0);
-    background-size: 24px 24px;
-    background-position: 0 0, 12px 12px;
+    background-image: var(--pattern-url);
     color: var(--text);
     font-size: 1rem;
     line-height: 1.66;
@@ -122,22 +122,22 @@
     flex-shrink: 0;
     stroke: currentColor;
     fill: none;
-    stroke-width: 1.75;
+    stroke-width: 1.8;
     stroke-linecap: round;
     stroke-linejoin: round;
   }
   .svg-ico.md { width: 19px; height: 19px; }
   .svg-ico.lg { width: 21px; height: 21px; }
 
-  /* Sticky Washi Header */
+  /* Sticky Ukiyo-e Ice Header */
   header {
     position: sticky;
     top: 0;
     z-index: 40;
     background: var(--nav-bg);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1.5px solid var(--border);
     padding: calc(10px + env(safe-area-inset-top)) 16px 9px;
   }
   .header-inner {
@@ -156,12 +156,11 @@
     gap: 10px;
     min-width: 0;
   }
-  /* Traditional Red Hanko Stamp Mark */
   .hanko-mark {
     width: 34px;
     height: 34px;
     border: 1.8px solid var(--vermilion);
-    border-radius: 5px;
+    border-radius: 4px;
     color: var(--vermilion);
     background: var(--vermilion-soft);
     font-family: var(--font-serif);
@@ -198,7 +197,7 @@
     align-items: center;
     gap: 6px;
     background: var(--surface);
-    border: 1px solid var(--border-strong);
+    border: 1.5px solid var(--border-strong);
     color: var(--text);
     padding: 0 12px;
     min-height: 38px;
@@ -206,7 +205,7 @@
     font-size: 0.79rem;
     font-weight: 700;
     font-family: var(--font-serif);
-    letter-spacing: 0.5px;
+    letter-spacing: 0.6px;
     cursor: pointer;
     white-space: nowrap;
     flex-shrink: 0;
@@ -236,10 +235,7 @@
     letter-spacing: 0.5px;
     white-space: nowrap;
   }
-  .font-btns {
-    display: inline-flex;
-    gap: 4px;
-  }
+  .font-btns { display: inline-flex; gap: 4px; }
   .font-pill {
     border: 1px solid var(--border);
     background: var(--surface);
@@ -262,7 +258,6 @@
     border-color: var(--accent);
   }
 
-  /* Main Container */
   main {
     max-width: 720px;
     margin: 0 auto;
@@ -279,158 +274,113 @@
   }
 
   /* =========================================================
-     JAPANESE SNOW-COUNTRY SCROLL HERO (信州・雪見旅帖)
+     UKIYO-E ICE-BLUE FULL WOODBLOCK HERO (藍摺繪・信州雪景)
      ========================================================= */
-  .yukiguni-hero {
+  .ukiyoe-hero {
     position: relative;
     overflow: hidden;
     background: var(--hero-bg);
-    color: #F6F3EC;
+    color: #F4F9FD;
     border-radius: 12px;
-    padding: 22px 20px 20px;
     margin-bottom: 18px;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    box-shadow: 0 12px 28px rgba(19, 30, 43, 0.24);
+    border: 2px solid #0D2D4D;
+    box-shadow:
+      inset 0 0 0 3px rgba(244, 249, 253, 0.18),
+      0 14px 32px rgba(13, 45, 77, 0.28);
   }
-  /* Subtle warm lantern moon glow + misty snow sky */
-  .yukiguni-hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background:
-      radial-gradient(circle at 20% 24%, rgba(250, 240, 220, 0.16), transparent 36%),
-      radial-gradient(circle at 82% 16%, rgba(190, 215, 240, 0.14), transparent 44%);
-    pointer-events: none;
-  }
-  /* Delicate drifting snow dots inside hero */
-  .snow-layer {
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    overflow: hidden;
-  }
-  .flake {
-    position: absolute;
-    top: -10px;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.78);
-    animation: snowfall linear infinite;
-  }
-  .flake:nth-child(1)  { left: 8%;  width: 3px; height: 3px; animation-duration: 9s;  animation-delay: 0s;   opacity: 0.65; }
-  .flake:nth-child(2)  { left: 19%; width: 4px; height: 4px; animation-duration: 12s; animation-delay: -3s;  opacity: 0.45; }
-  .flake:nth-child(3)  { left: 31%; width: 2.5px; height: 2.5px; animation-duration: 8s; animation-delay: -5s; opacity: 0.7; }
-  .flake:nth-child(4)  { left: 45%; width: 4px; height: 4px; animation-duration: 13s; animation-delay: -2s;  opacity: 0.5; }
-  .flake:nth-child(5)  { left: 58%; width: 3px; height: 3px; animation-duration: 10s; animation-delay: -6s;  opacity: 0.75; }
-  .flake:nth-child(6)  { left: 71%; width: 4.5px; height: 4.5px; animation-duration: 14s; animation-delay: -1s; opacity: 0.4; }
-  .flake:nth-child(7)  { left: 83%; width: 3px; height: 3px; animation-duration: 9.5s; animation-delay: -4s; opacity: 0.65; }
-  .flake:nth-child(8)  { left: 92%; width: 3.5px; height: 3.5px; animation-duration: 11s; animation-delay: -7s; opacity: 0.55; }
-  @keyframes snowfall {
-    0%   { transform: translate3d(0, -10px, 0); }
-    50%  { transform: translate3d(10px, 95px, 0); }
-    100% { transform: translate3d(-6px, 210px, 0); }
-  }
-
-  /* Japanese Ink Mountain & Cedar Torii Silhouette */
-  .hero-art {
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    width: 100%;
-    height: 92px;
-    pointer-events: none;
-    opacity: 0.24;
-  }
-
-  .hero-layout {
+  .ukiyoe-hero-top {
     position: relative;
+    z-index: 2;
+    padding: 20px 20px 6px;
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 14px;
+    gap: 12px;
   }
-  .hero-left {
-    flex: 1;
-    min-width: 0;
-  }
+  .hero-left { flex: 1; min-width: 0; }
   .hero-kicker {
     display: inline-flex;
     align-items: center;
     gap: 6px;
     font-family: var(--font-serif);
     font-size: 0.76rem;
-    letter-spacing: 2.2px;
-    color: rgba(246, 243, 236, 0.84);
-    margin-bottom: 8px;
+    letter-spacing: 2px;
+    color: #D2ECFA;
+    margin-bottom: 7px;
   }
   .hero-title {
     font-family: var(--font-serif);
     font-size: 1.56rem;
     font-weight: 800;
-    letter-spacing: 2.4px;
-    margin: 0 0 8px;
-    line-height: 1.32;
+    letter-spacing: 2.2px;
+    margin: 0 0 7px;
+    line-height: 1.3;
     color: #FFFFFF;
+    text-shadow: 0 2px 10px rgba(8, 25, 44, 0.45);
   }
   .hero-route {
-    font-size: 0.85rem;
-    color: rgba(242, 238, 230, 0.84);
-    letter-spacing: 0.5px;
-    margin: 0 0 16px;
-    line-height: 1.65;
+    font-size: 0.84rem;
+    color: rgba(235, 246, 254, 0.9);
+    letter-spacing: 0.4px;
+    margin: 0 0 13px;
+    line-height: 1.6;
   }
   .hero-stats {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 7px;
   }
   .hero-chip {
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    font-size: 0.77rem;
-    font-weight: 600;
-    background: rgba(15, 22, 32, 0.42);
-    border: 1px solid rgba(246, 243, 236, 0.24);
-    padding: 5px 10px;
-    border-radius: 5px;
-    color: #F6F3EC;
+    font-size: 0.76rem;
+    font-weight: 700;
+    background: rgba(8, 28, 48, 0.48);
+    border: 1px solid rgba(210, 236, 250, 0.34);
+    padding: 4px 10px;
+    border-radius: 4px;
+    color: #F4F9FD;
     letter-spacing: 0.4px;
   }
   .hero-chip.stamp {
-    background: rgba(181, 56, 42, 0.88);
-    border-color: rgba(255, 225, 220, 0.35);
+    background: #C23A2B;
+    border-color: rgba(255, 230, 224, 0.5);
     color: #FFFFFF;
     font-family: var(--font-serif);
   }
 
-  /* Vertical Japanese Calligraphy Strip + Red Seal */
-  .hero-vertical {
+  /* Traditional Ukiyo-e Cartouche Plaque (題簽) */
+  .ukiyoe-cartouche {
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 10px;
-    flex-shrink: 0;
-    padding-left: 12px;
-    border-left: 1px solid rgba(246, 243, 236, 0.22);
+    gap: 8px;
   }
-  .v-text {
+  .cartouche-box {
+    background: #F6FAFD;
+    color: #0F2338;
+    border: 2px solid #0D2D4D;
+    box-shadow: inset 0 0 0 1.5px #489AC4, 0 4px 12px rgba(8, 25, 44, 0.3);
+    padding: 8px 6px;
+    border-radius: 2px;
     writing-mode: vertical-rl;
     font-family: var(--font-serif);
-    font-size: 0.8rem;
-    letter-spacing: 3.5px;
-    color: rgba(246, 243, 236, 0.85);
-    line-height: 1.4;
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    line-height: 1.25;
   }
   .hero-seal {
-    width: 30px;
-    height: 30px;
-    border: 1.5px solid #F08A7E;
-    color: #FFE4E0;
-    background: rgba(181, 56, 42, 0.78);
-    border-radius: 3px;
+    width: 28px;
+    height: 28px;
+    border: 1.5px solid #FFD8D3;
+    color: #FFF4F2;
+    background: #C23A2B;
+    border-radius: 2px;
     font-family: var(--font-serif);
-    font-size: 0.68rem;
+    font-size: 0.66rem;
     font-weight: 800;
     writing-mode: vertical-rl;
     display: flex;
@@ -439,22 +389,110 @@
     letter-spacing: 1px;
   }
 
+  /* Panoramic Ukiyo-e Woodblock Illustration Stage */
+  .hero-scene-wrap {
+    position: relative;
+    width: 100%;
+    height: 146px;
+    margin-top: -6px;
+    pointer-events: none;
+  }
+  .hero-scene-svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  /* Gentle Drifting Snowflakes */
+  .snow-layer {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+  }
+  .flake {
+    position: absolute;
+    top: -12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.88);
+    animation: snowfall linear infinite;
+  }
+  .flake:nth-child(1)  { left: 6%;  width: 3px; height: 3px; animation-duration: 9s;   animation-delay: 0s;   opacity: 0.75; }
+  .flake:nth-child(2)  { left: 16%; width: 4.5px; height: 4.5px; animation-duration: 12.5s; animation-delay: -3s; opacity: 0.55; }
+  .flake:nth-child(3)  { left: 28%; width: 2.5px; height: 2.5px; animation-duration: 8.5s; animation-delay: -5s; opacity: 0.8; }
+  .flake:nth-child(4)  { left: 40%; width: 4px; height: 4px; animation-duration: 13s;  animation-delay: -2s;  opacity: 0.6; }
+  .flake:nth-child(5)  { left: 53%; width: 3px; height: 3px; animation-duration: 10s;  animation-delay: -6s;  opacity: 0.8; }
+  .flake:nth-child(6)  { left: 66%; width: 4.5px; height: 4.5px; animation-duration: 14s; animation-delay: -1s; opacity: 0.5; }
+  .flake:nth-child(7)  { left: 78%; width: 3px; height: 3px; animation-duration: 9.5s; animation-delay: -4s;  opacity: 0.72; }
+  .flake:nth-child(8)  { left: 89%; width: 3.5px; height: 3.5px; animation-duration: 11s; animation-delay: -7s; opacity: 0.65; }
+  @keyframes snowfall {
+    0%   { transform: translate3d(0, -10px, 0); }
+    50%  { transform: translate3d(12px, 140px, 0); }
+    100% { transform: translate3d(-8px, 310px, 0); }
+  }
+
   /* =========================================================
-     WASHI STATIONERY CARDS (和紙卡片)
+     DAY & TAB WOODBLOCK SCENE BANNERS (各章專屬浮世繪插畫橫幅)
+     ========================================================= */
+  .scene-banner {
+    position: relative;
+    border-radius: 9px;
+    overflow: hidden;
+    margin: -0.25rem -0.25rem 14px;
+    border: 1.5px solid var(--border-strong);
+    background: linear-gradient(175deg, #0F3558 0%, #246493 62%, #6AB0D4 100%);
+  }
+  .scene-banner svg {
+    width: 100%;
+    height: 112px;
+    display: block;
+  }
+  .scene-tag {
+    position: absolute;
+    top: 9px;
+    left: 10px;
+    background: rgba(250, 252, 254, 0.94);
+    color: #0F2338;
+    border: 1.5px solid #0F3558;
+    padding: 2px 9px;
+    border-radius: 3px;
+    font-family: var(--font-serif);
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    box-shadow: 0 2px 8px rgba(10, 30, 50, 0.22);
+  }
+  .scene-seal {
+    position: absolute;
+    top: 9px;
+    right: 10px;
+    background: #C23A2B;
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 232, 228, 0.6);
+    padding: 2px 6px;
+    border-radius: 2px;
+    font-family: var(--font-serif);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+  }
+
+  /* =========================================================
+     WOODBLOCK DOUBLE-FRAME CARDS (浮世繪雙框卡片)
      ========================================================= */
   .card {
     background: var(--surface);
-    border: 1px solid var(--border);
+    border: 1.5px solid var(--border);
     border-radius: var(--radius-card);
     padding: 1.12rem;
     margin-bottom: 14px;
     box-shadow: var(--shadow);
     position: relative;
   }
-  /* Subtle traditional top-line accent for lodging cards */
-  .card.stay-indigo { border-top: 3px solid var(--accent); }
-  .card.stay-amber  { border-top: 3px solid var(--gold); }
-  .card.stay-ok     { border-top: 3px solid var(--pine); }
+  .card.stay-indigo { border-top: 3.5px solid var(--accent); }
+  .card.stay-amber  { border-top: 3.5px solid var(--gold); }
+  .card.stay-ok     { border-top: 3.5px solid var(--pine); }
 
   .card-title {
     font-family: var(--font-serif);
@@ -489,15 +527,15 @@
   }
   .title-ico.ok { background: var(--pine-soft); color: var(--pine); }
 
-  /* Japanese Editorial Section Divider */
+  /* Section Divider with Edo Snowflake Ornament */
   .section-label {
     display: flex;
     align-items: center;
-    gap: 9px;
+    gap: 8px;
     font-family: var(--font-serif);
-    font-size: 0.86rem;
+    font-size: 0.87rem;
     font-weight: 800;
-    letter-spacing: 1.4px;
+    letter-spacing: 1.3px;
     color: var(--text);
     margin: 24px 2px 12px;
   }
@@ -505,7 +543,7 @@
     font-family: var(--font-serif);
     font-size: 0.72rem;
     color: var(--vermilion);
-    border: 1px solid var(--vermilion-border);
+    border: 1.2px solid var(--vermilion-border);
     background: var(--vermilion-soft);
     padding: 2px 7px;
     border-radius: 3px;
@@ -518,7 +556,7 @@
     background: linear-gradient(90deg, var(--border-strong), transparent);
   }
 
-  /* Badges (Hanko / Tag feel) */
+  /* Badges */
   .badge {
     display: inline-flex;
     align-items: center;
@@ -529,7 +567,7 @@
     border-radius: 4px;
     background: var(--accent-soft);
     color: var(--accent);
-    border: 1px solid transparent;
+    border: 1px solid var(--border);
     white-space: nowrap;
     letter-spacing: 0.3px;
   }
@@ -537,9 +575,7 @@
   .badge.danger { background: var(--vermilion-soft); color: var(--vermilion); border-color: var(--vermilion-border); }
   .badge.ok { background: var(--pine-soft); color: var(--pine); border-color: var(--pine-border); }
 
-  /* =========================================================
-     JAPANESE KIPPU (切符) TICKET FLIGHT CARD
-     ========================================================= */
+  /* Kippu Flight Ticket Card */
   .pnr-btn {
     display: inline-flex;
     align-items: center;
@@ -550,7 +586,7 @@
     border: 1.5px solid var(--vermilion);
     padding: 5px 10px;
     min-height: 34px;
-    border-radius: 5px;
+    border-radius: 4px;
     font-size: 0.84rem;
     font-weight: 700;
     letter-spacing: 1.4px;
@@ -568,11 +604,10 @@
   .flight-leg {
     position: relative;
     background: var(--surface-2);
-    border: 1px solid var(--border);
+    border: 1.2px solid var(--border);
     border-radius: 8px;
     padding: 14px 16px;
   }
-  /* Kippu ticket side notches */
   .flight-leg::before,
   .flight-leg::after {
     content: "";
@@ -582,11 +617,10 @@
     height: 12px;
     border-radius: 50%;
     background: var(--surface);
-    border: 1px solid var(--border);
+    border: 1.2px solid var(--border);
   }
   .flight-leg::before { left: -7px; }
   .flight-leg::after  { right: -7px; }
-
   .flight-top {
     display: flex;
     justify-content: space-between;
@@ -691,7 +725,7 @@
     border-color: var(--pine-border);
   }
 
-  /* Buttons (min-height >= 44px) */
+  /* Buttons (>= 44px touch target) */
   .btn-row {
     display: flex;
     flex-wrap: wrap;
@@ -710,7 +744,7 @@
     font-weight: 700;
     font-family: inherit;
     text-decoration: none;
-    border: 1px solid var(--border-strong);
+    border: 1.2px solid var(--border-strong);
     background: var(--surface-2);
     color: var(--text);
     cursor: pointer;
@@ -727,16 +761,16 @@
   }
   .btn.primary:hover { background: var(--accent-light); border-color: var(--accent-light); }
 
-  /* Collapsible Video Drawer */
+  /* Video Drawer */
   .video-fold {
     margin-top: 12px;
     background: var(--surface-2);
-    border: 1px solid var(--border);
+    border: 1.2px solid var(--border);
     border-radius: 8px;
     overflow: hidden;
     transition: border-color 0.15s ease;
   }
-  .video-fold[open] { border-color: var(--vermilion); }
+  .video-fold[open] { border-color: var(--accent); }
   .video-fold summary {
     padding: 11px 13px;
     min-height: 46px;
@@ -777,7 +811,7 @@
   }
   .video-fold[open] .video-chev {
     transform: rotate(180deg);
-    color: var(--vermilion);
+    color: var(--accent);
   }
   .video-body { padding: 0 12px 12px; }
   .video-wrap {
@@ -801,7 +835,7 @@
     margin-top: 8px;
   }
 
-  /* Japanese Chapter Day Selector */
+  /* Day Selector */
   .day-pills {
     display: flex;
     gap: 8px;
@@ -819,7 +853,7 @@
     padding: 9px 14px;
     min-height: 44px;
     border-radius: 6px;
-    border: 1px solid var(--border-strong);
+    border: 1.2px solid var(--border-strong);
     background: var(--surface);
     color: var(--text);
     font-family: var(--font-serif);
@@ -839,10 +873,10 @@
   .day-pill .sub-d {
     font-family: var(--font-mono);
     font-size: 0.75rem;
-    opacity: 0.84;
+    opacity: 0.85;
   }
 
-  /* Timeline (日式行程軸) */
+  /* Timeline */
   .day-content { display: none; }
   .day-content.active {
     display: block;
@@ -856,7 +890,6 @@
     margin-left: 7px;
   }
   .tl-item:last-child { border-left-color: transparent; padding-bottom: 4px; }
-  /* Diamond Japanese node marker */
   .tl-dot {
     position: absolute;
     left: -6px;
@@ -864,9 +897,9 @@
     width: 10px;
     height: 10px;
     transform: rotate(45deg);
-    background: var(--vermilion);
+    background: var(--accent);
     border: 2px solid var(--surface);
-    box-shadow: 0 0 0 1px var(--vermilion);
+    box-shadow: 0 0 0 1.2px var(--accent);
   }
   .tl-time {
     display: inline-block;
@@ -874,7 +907,7 @@
     font-size: 0.78rem;
     font-weight: 700;
     color: var(--accent);
-    background: var(--surface-2);
+    background: var(--accent-soft);
     border: 1px solid var(--border);
     padding: 2px 9px;
     border-radius: 4px;
@@ -895,7 +928,7 @@
   }
   .tl-desc strong { color: var(--text); }
 
-  /* Callout Boxes */
+  /* Callouts */
   .note-box,
   .ok-box,
   .planb-box {
@@ -924,7 +957,7 @@
     color: var(--text);
   }
 
-  /* Flashcards (和風指差旅卡) */
+  /* Flashcards */
   .fc-filter {
     display: flex;
     gap: 8px;
@@ -935,7 +968,7 @@
   .fc-filter::-webkit-scrollbar { display: none; }
   .fc-card {
     background: var(--surface);
-    border: 1px solid var(--border);
+    border: 1.5px solid var(--border);
     border-left: 4px solid var(--accent);
     border-radius: var(--radius-card);
     padding: 15px 16px;
@@ -950,7 +983,7 @@
     display: block;
   }
   .fc-card.priority { border-left-color: var(--vermilion); }
-  .fc-card:hover { border-color: var(--vermilion); }
+  .fc-card:hover { border-color: var(--accent); }
   .fc-card:active { opacity: 0.85; }
   .fc-header {
     display: flex;
@@ -987,10 +1020,7 @@
     padding: 11px 13px;
     border-radius: 6px;
   }
-  .fc-zh {
-    font-size: 0.87rem;
-    color: var(--text-muted);
-  }
+  .fc-zh { font-size: 0.87rem; color: var(--text-muted); }
   .fc-footer {
     margin-top: 10px;
     padding-top: 9px;
@@ -1018,7 +1048,7 @@
   /* Checklist + Progress Bar */
   .progress-track {
     width: 100%;
-    height: 7px;
+    height: 8px;
     background: var(--surface-2);
     border-radius: 999px;
     overflow: hidden;
@@ -1028,7 +1058,7 @@
   .progress-fill {
     height: 100%;
     width: 0%;
-    background: linear-gradient(90deg, var(--vermilion), var(--pine));
+    background: linear-gradient(90deg, var(--accent), var(--ice));
     border-radius: 999px;
     transition: width 0.25s var(--ease);
   }
@@ -1049,7 +1079,7 @@
     width: 21px;
     height: 21px;
     margin-top: 3px;
-    accent-color: var(--vermilion);
+    accent-color: var(--accent);
     flex-shrink: 0;
     cursor: pointer;
   }
@@ -1098,7 +1128,7 @@
     font-size: 0.82rem;
   }
 
-  /* Bottom Washi Navigation Bar (旅のしおり) */
+  /* Bottom Ukiyo-e Dock */
   nav.bottom-nav {
     position: fixed;
     bottom: 0;
@@ -1108,7 +1138,7 @@
     background: var(--nav-bg);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
-    border-top: 1px solid var(--border-strong);
+    border-top: 1.5px solid var(--border-strong);
     padding: 4px 8px calc(6px + env(safe-area-inset-bottom));
   }
   .nav-inner {
@@ -1140,15 +1170,15 @@
   }
   .nav-btn:hover { color: var(--text); }
   .nav-btn.active {
-    color: var(--vermilion);
-    background: var(--vermilion-soft);
+    color: var(--accent);
+    background: var(--accent-soft);
   }
   .nav-btn.active::after {
     content: "";
     position: absolute;
     top: 0;
-    left: 28%;
-    right: 28%;
+    left: 26%;
+    right: 26%;
     height: 2.5px;
     border-radius: 2px;
     background: var(--vermilion);
@@ -1159,8 +1189,8 @@
     position: fixed;
     inset: 0;
     z-index: 100;
-    background: rgba(12, 15, 20, 0.97);
-    color: #F6F3EC;
+    background: rgba(7, 18, 30, 0.97);
+    color: #F4F9FD;
     display: none;
     flex-direction: column;
     justify-content: space-between;
@@ -1177,15 +1207,11 @@
     width: 100%;
     margin: 0 auto;
   }
-  .modal-controls {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
+  .modal-controls { display: flex; align-items: center; gap: 8px; }
   .modal-size-btn {
-    background: rgba(246, 243, 236, 0.12);
-    color: #F6F3EC;
-    border: 1px solid rgba(246, 243, 236, 0.28);
+    background: rgba(244, 249, 253, 0.12);
+    color: #F4F9FD;
+    border: 1px solid rgba(244, 249, 253, 0.28);
     border-radius: 6px;
     min-width: 44px;
     min-height: 44px;
@@ -1230,18 +1256,18 @@
   }
   .modal-zh {
     font-size: 1.05rem;
-    color: #E2DDD2;
+    color: #D2E4F3;
     padding-top: 16px;
-    border-top: 1px solid rgba(246, 243, 236, 0.2);
+    border-top: 1px solid rgba(244, 249, 253, 0.2);
   }
   .modal-speak {
     margin-top: 16px;
-    background: rgba(181, 56, 42, 0.2);
-    border: 1px solid rgba(229, 106, 92, 0.45);
+    background: rgba(107, 198, 238, 0.14);
+    border: 1px solid rgba(107, 198, 238, 0.4);
     border-radius: 8px;
     padding: 13px 16px;
     font-size: 0.98rem;
-    color: #FFDCD7;
+    color: #C9EBFA;
   }
 
   /* Toast */
@@ -1250,14 +1276,14 @@
     top: calc(18px + env(safe-area-inset-top));
     left: 50%;
     transform: translate(-50%, -14px);
-    background: #1F1D1A;
-    color: #FCFBF7;
-    border: 1px solid rgba(246, 243, 236, 0.2);
+    background: #0F2338;
+    color: #FAFCFE;
+    border: 1px solid rgba(107, 198, 238, 0.35);
     padding: 10px 18px;
     border-radius: 6px;
     font-size: 0.85rem;
     font-weight: 700;
-    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
     opacity: 0;
     pointer-events: none;
     z-index: 200;
@@ -1271,6 +1297,8 @@
   @media (min-width: 640px) {
     .flight-grid { grid-template-columns: 1fr 1fr; }
     main { padding: 20px 24px 30px; }
+    .hero-scene-wrap { height: 168px; }
+    .scene-banner svg { height: 128px; }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -1318,15 +1346,15 @@
   <div class="header-inner">
     <div class="header-top">
       <div class="brand-wrap">
-        <div class="hanko-mark" aria-hidden="true">信州</div>
+        <div class="hanko-mark" aria-hidden="true">藍摺</div>
         <div style="min-width:0">
-          <div class="brand-title">信州雪國 ‧ 冬紀行旅帖</div>
-          <div class="brand-sub">劉建欣｜2027/2/7(日)–2/11(四) 五日獨旅最終版</div>
+          <div class="brand-title">信州雪國 ‧ 藍摺冬紀行</div>
+          <div class="brand-sub">劉建欣｜2027/2/7(日)–2/11(四) 五日獨旅手冊</div>
         </div>
       </div>
-      <button class="theme-btn" id="themeToggle" onclick="toggleTheme()" aria-label="切換雪夜與雪晝主題">
+      <button class="theme-btn" id="themeToggle" onclick="toggleTheme()" aria-label="切換月夜與雪晝主題">
         <svg class="svg-ico" id="themeIco" aria-hidden="true"><use href="#ico-moon"/></svg>
-        <span id="themeText">雪夜</span>
+        <span id="themeText">月夜</span>
       </button>
     </div>
     <div class="font-bar">
@@ -1347,42 +1375,133 @@
 <main>
   <!-- ==================== TAB 1: 總覽 ==================== -->
   <section id="tab-overview" class="tab-panel active">
-    <div class="yukiguni-hero">
+    <div class="ukiyoe-hero">
       <div class="snow-layer" aria-hidden="true">
         <span class="flake"></span><span class="flake"></span><span class="flake"></span><span class="flake"></span>
         <span class="flake"></span><span class="flake"></span><span class="flake"></span><span class="flake"></span>
       </div>
-      <!-- Japanese Sumi-e Snow Mountains & Torii Gate Silhouette -->
-      <svg class="hero-art" viewBox="0 0 600 100" preserveAspectRatio="none" fill="none" aria-hidden="true">
-        <path d="M0 100 L95 42 L178 82 L275 26 L365 78 L455 38 L540 80 L600 54 L600 100 Z" fill="#FFFFFF" fill-opacity="0.32"/>
-        <path d="M0 100 L60 66 L150 92 L248 48 L332 88 L430 56 L525 90 L600 72 L600 100 Z" fill="#FFFFFF" fill-opacity="0.5"/>
-        <!-- Minimalist Shinto Torii Silhouette -->
-        <g transform="translate(476, 38)" fill="#FFFFFF" fill-opacity="0.85">
-          <path d="M0 4 Q22 -1 44 4 L42 8 Q22 4 2 8 Z"/>
-          <rect x="6" y="13" width="32" height="3"/>
-          <rect x="11" y="7" width="4" height="38"/>
-          <rect x="29" y="7" width="4" height="38"/>
-        </g>
-      </svg>
 
-      <div class="hero-layout">
+      <div class="ukiyoe-hero-top">
         <div class="hero-left">
           <div class="hero-kicker">
             <svg class="svg-ico" style="width:13px;height:13px" aria-hidden="true"><use href="#ico-snowflake"/></svg>
-            二〇二七年 ‧ 如月雪見
+            浮世繪藍摺 ‧ 二〇二七年如月
           </div>
-          <h1 class="hero-title">信州雪國獨旅手冊</h1>
-          <p class="hero-route">善光寺晨光 ‧ 戶隱巨杉雪道 ‧ 澀溫泉湯煙 ‧ 地獄谷雪猴 ‧ 松本城冬夜光雕</p>
+          <h1 class="hero-title">信州雪國五日名勝</h1>
+          <p class="hero-route">善光寺晨光 ‧ 戶隱巨杉鳥居 ‧ 澀溫泉雪猴 ‧ 松本城冬夜倒影</p>
           <div class="hero-stats">
             <span class="hero-chip stamp" id="countdownBadge">五天四夜</span>
             <span class="hero-chip">2/7 – 2/11</span>
             <span class="hero-chip">星宇台中直飛</span>
           </div>
         </div>
-        <div class="hero-vertical" aria-hidden="true">
-          <div class="v-text">信州冬紀行</div>
+        <div class="ukiyoe-cartouche" aria-hidden="true">
+          <div class="cartouche-box">信州雪景旅帖</div>
           <div class="hero-seal">雪國</div>
         </div>
+      </div>
+
+      <!-- Bespoke Ukiyo-e Woodblock Print Panorama: Japanese Alps + Kasumi Clouds + Red Torii + Cedar Forest + Wooden Bridge + Seigaiha Waves -->
+      <div class="hero-scene-wrap" aria-hidden="true">
+        <svg class="hero-scene-svg" viewBox="0 0 720 175" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="alpsDark" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#174974"/>
+              <stop offset="100%" stop-color="#0D2C4B"/>
+            </linearGradient>
+            <linearGradient id="alpsMid" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#2E6F9E"/>
+              <stop offset="100%" stop-color="#17466E"/>
+            </linearGradient>
+            <linearGradient id="riverIce" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#123C63"/>
+              <stop offset="50%" stop-color="#2973A4"/>
+              <stop offset="100%" stop-color="#123C63"/>
+            </linearGradient>
+            <linearGradient id="kasumi" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#E7F4FC" stop-opacity="0.05"/>
+              <stop offset="35%" stop-color="#E7F4FC" stop-opacity="0.45"/>
+              <stop offset="70%" stop-color="#E7F4FC" stop-opacity="0.32"/>
+              <stop offset="100%" stop-color="#E7F4FC" stop-opacity="0.04"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Pale Winter Moon -->
+          <circle cx="118" cy="34" r="24" fill="#F4FAFE" fill-opacity="0.9"/>
+          <circle cx="118" cy="34" r="32" fill="#BCE3F7" fill-opacity="0.18"/>
+
+          <!-- Ukiyo-e Kasumi (Horizontal Cloud Mist Bands) -->
+          <path d="M-10 46 Q90 36 190 48 Q265 56 340 44 L340 58 Q250 66 170 57 Q75 48 -10 58 Z" fill="url(#kasumi)"/>
+          <path d="M370 30 Q470 20 565 32 Q645 40 730 28 L730 42 Q635 50 550 41 Q455 34 370 42 Z" fill="url(#kasumi)"/>
+
+          <!-- Distant Snow-Capped Northern Alps (Hokusai-style jagged peaks) -->
+          <path d="M-10 132 L72 64 L132 102 L226 32 L318 96 L392 50 L488 106 L584 44 L670 98 L730 68 L730 140 L-10 140 Z" fill="url(#alpsMid)" stroke="#0B243D" stroke-width="1.5"/>
+          <!-- Snow caps on distant peaks -->
+          <path d="M226 32 L196 55 L212 52 L222 65 L235 54 L249 62 L262 57 Z" fill="#F5FAFE"/>
+          <path d="M392 50 L368 68 L382 65 L391 76 L404 66 L416 70 Z" fill="#F5FAFE"/>
+          <path d="M584 44 L556 66 L572 62 L584 74 L597 64 L612 69 Z" fill="#F5FAFE"/>
+          <path d="M72 64 L52 80 L65 78 L74 87 L84 79 L95 82 Z" fill="#F5FAFE"/>
+
+          <!-- Midground Snowy Ridge -->
+          <path d="M-10 142 Q125 94 250 120 Q390 146 535 104 Q635 76 730 112 L730 155 L-10 155 Z" fill="url(#alpsDark)" stroke="#0A2138" stroke-width="1.4"/>
+          <path d="M-10 142 Q125 94 250 120 Q390 146 535 104 Q635 76 730 112 L730 122 Q635 88 535 114 Q390 156 250 130 Q125 106 -10 150 Z" fill="#EBF6FD" fill-opacity="0.88"/>
+
+          <!-- Snow-Laden Japanese Cedar Trees (Togakushi Giant Cedars) Left -->
+          <g fill="#0A223A" stroke="#07182B" stroke-width="0.8">
+            <polygon points="48,76 30,118 66,118"/>
+            <polygon points="48,96 26,136 70,136"/>
+            <path d="M48 76 L37 101 Q48 97 59 101 Z" fill="#F5FAFE" stroke="none"/>
+            <path d="M48 96 L35 116 Q48 112 61 116 Z" fill="#E6F4FC" stroke="none"/>
+
+            <polygon points="86,86 71,122 101,122"/>
+            <polygon points="86,104 68,138 104,138"/>
+            <path d="M86 86 L77 106 Q86 103 95 106 Z" fill="#F5FAFE" stroke="none"/>
+          </g>
+
+          <!-- Iconic Vermilion Shinto Torii Gate in Snow (Right-Center) -->
+          <g transform="translate(532, 62)">
+            <!-- Pillars -->
+            <rect x="16" y="18" width="6.5" height="58" fill="#C23A2B" stroke="#5A1510" stroke-width="1"/>
+            <rect x="57.5" y="18" width="6.5" height="58" fill="#C23A2B" stroke="#5A1510" stroke-width="1"/>
+            <!-- Lower tie beam (Nuki) -->
+            <rect x="6" y="29" width="68" height="6" fill="#C23A2B" stroke="#5A1510" stroke-width="1"/>
+            <!-- Center tablet -->
+            <rect x="36.5" y="18" width="7" height="12" fill="#10253A"/>
+            <!-- Curved top lintel (Kasagi) -->
+            <path d="M-2 14 Q40 6 82 14 L78 21 Q40 15 2 21 Z" fill="#C23A2B" stroke="#5A1510" stroke-width="1"/>
+            <!-- Fresh snow resting on top of Torii! -->
+            <path d="M0 13 Q40 5 80 13 Q40 10 0 13 Z" fill="#FFFFFF"/>
+            <rect x="7" y="27.5" width="66" height="2.2" rx="1" fill="#F4FAFE"/>
+          </g>
+
+          <!-- Cedar Trees beside Torii -->
+          <g fill="#0A223A">
+            <polygon points="635,74 616,120 654,120"/>
+            <polygon points="635,96 612,138 658,138"/>
+            <path d="M635 74 L624 98 Q635 94 646 98 Z" fill="#F5FAFE"/>
+            <polygon points="674,84 659,124 689,124"/>
+            <path d="M674 84 L665 104 Q674 101 683 104 Z" fill="#F5FAFE"/>
+          </g>
+
+          <!-- Arched Wooden Bridge (Taiko-bashi) over Icy Stream -->
+          <path d="M235 144 Q330 112 425 144" fill="none" stroke="#F4FAFE" stroke-width="5" stroke-linecap="round"/>
+          <path d="M235 144 Q330 112 425 144" fill="none" stroke="#102F4D" stroke-width="2" stroke-linecap="round"/>
+          <path d="M242 135 Q330 104 418 135" fill="none" stroke="#C23A2B" stroke-width="2.2"/>
+          <!-- Bridge posts -->
+          <g stroke="#C23A2B" stroke-width="2">
+            <line x1="255" y1="130" x2="255" y2="140"/>
+            <line x1="292" y1="120" x2="292" y2="130"/>
+            <line x1="330" y1="116" x2="330" y2="126"/>
+            <line x1="368" y1="120" x2="368" y2="130"/>
+            <line x1="405" y1="130" x2="405" y2="140"/>
+          </g>
+
+          <!-- Foreground Ice-Blue River & Hokusai Wave Lines -->
+          <rect x="0" y="138" width="720" height="38" fill="url(#riverIce)"/>
+          <path d="M-10 144 Q40 138 90 144 T190 144 T290 144 T390 144 T490 144 T590 144 T690 144 T740 144" fill="none" stroke="#BCE3F7" stroke-width="1.6" stroke-opacity="0.72"/>
+          <path d="M-20 156 Q35 149 90 156 T200 156 T310 156 T420 156 T530 156 T640 156 T750 156" fill="none" stroke="#E8F6FD" stroke-width="1.3" stroke-opacity="0.55"/>
+          <path d="M10 166 Q65 160 120 166 T230 166 T340 166 T450 166 T560 166 T670 166" fill="none" stroke="#9DD2EE" stroke-width="1.2" stroke-opacity="0.5"/>
+        </svg>
       </div>
     </div>
 
@@ -1556,6 +1675,28 @@
     <!-- DAY 1 -->
     <div id="day-1" class="day-content active">
       <div class="card">
+        <!-- Day 1 Ukiyo-e Illustration: Shinkansen gliding past snowy Mount Fuji / Nagano mountains -->
+        <div class="scene-banner" aria-hidden="true">
+          <span class="scene-tag">初日 ‧ 雪原疾走</span>
+          <span class="scene-seal">新幹線</span>
+          <svg viewBox="0 0 640 120" preserveAspectRatio="xMidYMax slice">
+            <circle cx="520" cy="28" r="16" fill="#F4FAFE" fill-opacity="0.88"/>
+            <path d="M-10 92 L110 42 L205 78 L340 22 L475 78 L580 48 L650 86 L650 120 L-10 120 Z" fill="#184C78"/>
+            <!-- Fuji-like iconic snow cap -->
+            <path d="M340 22 L298 44 L318 40 L330 50 L344 40 L358 49 L378 42 Z" fill="#F5FAFE"/>
+            <path d="M110 42 L86 56 L102 53 L112 62 L124 54 L136 58 Z" fill="#E3F3FC"/>
+            <!-- Snowy elevated viaduct -->
+            <rect x="0" y="92" width="640" height="28" fill="#0E2E4D"/>
+            <g fill="#194B76"><rect x="45" y="102" width="46" height="18" rx="6"/><rect x="145" y="102" width="46" height="18" rx="6"/><rect x="245" y="102" width="46" height="18" rx="6"/><rect x="345" y="102" width="46" height="18" rx="6"/><rect x="445" y="102" width="46" height="18" rx="6"/><rect x="545" y="102" width="46" height="18" rx="6"/></g>
+            <!-- Hokuriku Shinkansen E7 train silhouette (ivory + copper gold + Prussian blue stripe) -->
+            <path d="M110 92 L485 92 L526 92 Q546 92 552 86 Q532 76 492 75 L110 75 Z" fill="#F7FBFE" stroke="#0B2239" stroke-width="1.2"/>
+            <path d="M110 75 L492 75 Q524 76 544 83 L110 81 Z" fill="#174D7E"/>
+            <rect x="110" y="83" width="415" height="2.4" fill="#C4873B"/>
+            <g fill="#0E2E4D"><rect x="140" y="79" width="22" height="3.2" rx="1"/><rect x="172" y="79" width="22" height="3.2" rx="1"/><rect x="204" y="79" width="22" height="3.2" rx="1"/><rect x="256" y="79" width="22" height="3.2" rx="1"/><rect x="288" y="79" width="22" height="3.2" rx="1"/><rect x="320" y="79" width="22" height="3.2" rx="1"/><rect x="372" y="79" width="22" height="3.2" rx="1"/><rect x="404" y="79" width="22" height="3.2" rx="1"/><rect x="436" y="79" width="22" height="3.2" rx="1"/></g>
+            <line x1="0" y1="92" x2="640" y2="92" stroke="#E8F6FD" stroke-width="2"/>
+          </svg>
+        </div>
+
         <div class="card-title"><span>Day 1｜台中直飛 → 北陸新幹線直奔長野</span><span class="badge">輕鬆移動</span></div>
         <div class="tl-item">
           <div class="tl-dot"></div>
@@ -1643,6 +1784,41 @@
     <!-- DAY 2 -->
     <div id="day-2" class="day-content">
       <div class="card">
+        <!-- Day 2 Ukiyo-e Illustration: Togakushi Giant Cedars + Red Zuishinmon Gate + Onsen Steam -->
+        <div class="scene-banner" aria-hidden="true">
+          <span class="scene-tag">二日 ‧ 戶隱湯煙</span>
+          <span class="scene-seal">巨杉</span>
+          <svg viewBox="0 0 640 120" preserveAspectRatio="xMidYMax slice">
+            <!-- Snow path receding into giant cedar forest -->
+            <path d="M0 95 Q180 78 320 96 Q460 112 640 88 L640 120 L0 120 Z" fill="#EBF6FD"/>
+            <path d="M235 120 Q300 94 316 82 L334 82 Q350 96 420 120 Z" fill="#CFE7F6"/>
+            <!-- Tall Cedar Trunks flanking avenue -->
+            <g fill="#0D2C4A">
+              <rect x="78" y="8" width="16" height="106"/><polygon points="86,0 56,42 116,42"/><polygon points="86,20 50,62 122,62"/>
+              <rect x="148" y="18" width="13" height="90"/><polygon points="154,10 130,48 178,48"/><polygon points="154,30 126,68 182,68"/>
+              <rect x="468" y="16" width="14" height="92"/><polygon points="475,8 448,48 502,48"/><polygon points="475,28 444,68 506,68"/>
+              <rect x="546" y="6" width="17" height="108"/><polygon points="554,0 524,44 584,44"/><polygon points="554,22 518,64 590,64"/>
+            </g>
+            <!-- Snow on cedar boughs -->
+            <g fill="#F6FBFE" fill-opacity="0.9">
+              <path d="M86 0 L68 24 Q86 20 104 24 Z"/><path d="M154 10 L140 30 Q154 27 168 30 Z"/>
+              <path d="M475 8 L460 28 Q475 25 490 28 Z"/><path d="M554 0 L536 24 Q554 20 572 24 Z"/>
+            </g>
+            <!-- Zuishinmon Red Gate (center) -->
+            <g transform="translate(275, 42)">
+              <path d="M-8 16 Q48 -4 104 16 L96 24 Q48 12 0 24 Z" fill="#0B2239"/>
+              <path d="M-5 15 Q48 -2 101 15 Q48 5 -5 15 Z" fill="#FFFFFF"/>
+              <rect x="10" y="22" width="76" height="32" fill="#C23A2B" stroke="#5A1510" stroke-width="1"/>
+              <rect x="34" y="30" width="28" height="24" fill="#0E2E4D"/>
+            </g>
+            <!-- Onsen steam curls right side -->
+            <g fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.7" stroke-linecap="round">
+              <path d="M598 94 Q590 80 598 68 Q606 56 598 44"/>
+              <path d="M612 96 Q604 82 612 70 Q620 58 612 46"/>
+            </g>
+          </svg>
+        </div>
+
         <div class="card-title"><span>Day 2｜戶隱巨杉雪道 → 澀溫泉泡湯</span><span class="badge amber">先苦後甘</span></div>
         <div class="tl-item">
           <div class="tl-dot"></div>
@@ -1728,6 +1904,48 @@
     <!-- DAY 3 -->
     <div id="day-3" class="day-content">
       <div class="card">
+        <!-- Day 3 Ukiyo-e Illustration: Matsumoto Castle (Crow Castle) illuminated & reflected in winter moat -->
+        <div class="scene-banner" aria-hidden="true">
+          <span class="scene-tag">三日 ‧ 烏城映雪</span>
+          <span class="scene-seal">光雕</span>
+          <svg viewBox="0 0 640 120" preserveAspectRatio="xMidYMax slice">
+            <!-- Night aurora light beams behind Matsumoto Castle -->
+            <circle cx="320" cy="70" r="68" fill="#6BC6EE" fill-opacity="0.22"/>
+            <circle cx="130" cy="28" r="14" fill="#F4FAFE" fill-opacity="0.88"/>
+            <!-- Stone foundation (Ishigaki) -->
+            <path d="M242 82 L254 68 L386 68 L398 82 Z" fill="#173859" stroke="#0B1E33" stroke-width="1"/>
+            <!-- Matsumoto Castle multi-tiered black & white keep -->
+            <g transform="translate(264, 16)">
+              <!-- Tier 1 -->
+              <rect x="8" y="42" width="96" height="11" fill="#F4FAFE"/><rect x="8" y="47" width="96" height="6" fill="#0B1F36"/>
+              <path d="M-4 44 Q56 35 116 44 L110 47 Q56 41 2 47 Z" fill="#0A1B2E"/>
+              <path d="M-2 43 Q56 34 114 43" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+              <!-- Tier 2 -->
+              <rect x="20" y="28" width="72" height="11" fill="#F4FAFE"/><rect x="20" y="33" width="72" height="6" fill="#0B1F36"/>
+              <path d="M10 30 Q56 22 102 30 L96 33 Q56 27 16 33 Z" fill="#0A1B2E"/>
+              <path d="M12 29 Q56 21 100 29" fill="none" stroke="#FFFFFF" stroke-width="1.3"/>
+              <!-- Tier 3 Top Keep -->
+              <rect x="33" y="14" width="46" height="11" fill="#F4FAFE"/><rect x="33" y="19" width="46" height="6" fill="#0B1F36"/>
+              <path d="M22 15 Q56 6 90 15 L84 18 Q56 12 28 18 Z" fill="#0A1B2E"/>
+              <path d="M24 14 Q56 5 88 14" fill="none" stroke="#FFFFFF" stroke-width="1.3"/>
+              <!-- Golden Shachihoko ornament hints -->
+              <circle cx="38" cy="8" r="2" fill="#F2C46D"/><circle cx="74" cy="8" r="2" fill="#F2C46D"/>
+            </g>
+            <!-- Vermilion Uzumi Bridge on left -->
+            <path d="M74 84 Q138 66 202 84" fill="none" stroke="#C23A2B" stroke-width="4"/>
+            <path d="M76 80 Q138 63 200 80" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+            <!-- Moat Water & Inverted Castle Reflection -->
+            <rect x="0" y="82" width="640" height="38" fill="#0C2A47"/>
+            <g opacity="0.34" transform="translate(264, 146) scale(1, -0.75)">
+              <rect x="8" y="42" width="96" height="11" fill="#BCE3F7"/>
+              <rect x="20" y="28" width="72" height="11" fill="#BCE3F7"/>
+              <rect x="33" y="14" width="46" height="11" fill="#BCE3F7"/>
+            </g>
+            <path d="M0 94 Q80 90 160 94 T320 94 T480 94 T640 94" fill="none" stroke="#6BC6EE" stroke-width="1.2" stroke-opacity="0.6"/>
+            <path d="M20 107 Q100 103 180 107 T340 107 T500 107 T640 107" fill="none" stroke="#BCE3F7" stroke-width="1" stroke-opacity="0.45"/>
+          </svg>
+        </div>
+
         <div class="card-title"><span>Day 3｜雪猴秘境 → 松本城日夜雙景</span><span class="badge danger">精實充實日</span></div>
         <div class="tl-item">
           <div class="tl-dot"></div>
@@ -1781,6 +1999,31 @@
     <!-- DAY 4 -->
     <div id="day-4" class="day-content">
       <div class="card">
+        <!-- Day 4 Ukiyo-e Illustration: Zenkoji Temple Dawn Roof + Tokyo Skytree Silhouette -->
+        <div class="scene-banner" aria-hidden="true">
+          <span class="scene-tag">四日 ‧ 古剎歸途</span>
+          <span class="scene-seal">善光寺</span>
+          <svg viewBox="0 0 640 120" preserveAspectRatio="xMidYMax slice">
+            <!-- Morning sun over Zenkoji -->
+            <circle cx="195" cy="40" r="24" fill="#FDE4C8" fill-opacity="0.82"/>
+            <!-- Zenkoji Temple Grand Roof (left) -->
+            <g transform="translate(86, 46)">
+              <path d="M0 32 Q110 -12 220 32 L205 38 Q110 4 15 38 Z" fill="#0B2239"/>
+              <path d="M5 31 Q110 -10 215 31" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+              <rect x="24" y="36" width="172" height="36" fill="#17446E"/>
+              <g fill="#F4C983" fill-opacity="0.75"><rect x="64" y="46" width="12" height="22"/><rect x="104" y="46" width="12" height="22"/><rect x="144" y="46" width="12" height="22"/></g>
+            </g>
+            <!-- Tokyo Skytree rising on the right -->
+            <g transform="translate(500, 8)" stroke="#EBF6FD" fill="none">
+              <path d="M24 0 L19 108 M24 0 L29 108" stroke-width="2"/>
+              <rect x="16" y="34" width="16" height="6" rx="2" fill="#EBF6FD"/>
+              <rect x="18" y="20" width="12" height="4" rx="1" fill="#EBF6FD"/>
+              <line x1="24" y1="0" x2="24" y2="-8" stroke-width="1.5"/>
+            </g>
+            <rect x="0" y="102" width="640" height="18" fill="#0E2E4D"/>
+          </svg>
+        </div>
+
         <div class="card-title"><span>Day 4｜善光寺晨光 → 新幹線回東京押上</span><span class="badge ok">從容收心</span></div>
         <div class="tl-item">
           <div class="tl-dot"></div>
@@ -1819,6 +2062,30 @@
     <!-- DAY 5 -->
     <div id="day-5" class="day-content">
       <div class="card">
+        <!-- Day 5 Ukiyo-e Illustration: Asakusa Red Lantern + Sumida River Waves + Homebound Flight -->
+        <div class="scene-banner" aria-hidden="true">
+          <span class="scene-tag">最終日 ‧ 隅田返航</span>
+          <span class="scene-seal">淺草</span>
+          <svg viewBox="0 0 640 120" preserveAspectRatio="xMidYMax slice">
+            <!-- Asakusa Kaminarimon Giant Red Lantern -->
+            <g transform="translate(150, 18)">
+              <rect x="24" y="0" width="24" height="7" fill="#0B2239"/>
+              <ellipse cx="36" cy="36" rx="28" ry="30" fill="#C23A2B" stroke="#5A1510" stroke-width="1.5"/>
+              <path d="M12 24 Q36 28 60 24 M10 36 Q36 40 62 36 M12 48 Q36 52 60 48" fill="none" stroke="#5A1510" stroke-width="1" stroke-opacity="0.5"/>
+              <rect x="24" y="63" width="24" height="7" fill="#0B2239"/>
+            </g>
+            <!-- Flight arc climbing into clear winter sky -->
+            <path d="M270 76 Q410 42 548 28" fill="none" stroke="#EBF6FD" stroke-width="1.6" stroke-dasharray="5 5"/>
+            <g transform="translate(546, 22) rotate(-12)" fill="#FFFFFF">
+              <path d="M0 4 L18 0 L8 7 L14 13 L4 9 L-4 10 L1 6 Z"/>
+            </g>
+            <!-- Sumida River Seigaiha Waves -->
+            <rect x="0" y="92" width="640" height="28" fill="#0F3558"/>
+            <path d="M0 98 Q40 90 80 98 T160 98 T240 98 T320 98 T400 98 T480 98 T560 98 T640 98" fill="none" stroke="#BCE3F7" stroke-width="1.6"/>
+            <path d="M-20 110 Q20 102 60 110 T140 110 T220 110 T300 110 T380 110 T460 110 T540 110 T620 110" fill="none" stroke="#85C7E8" stroke-width="1.3"/>
+          </svg>
+        </div>
+
         <div class="card-title"><span>Day 5｜淺草下町晨步 → 直達成田返台</span><span class="badge ok">輕鬆返程</span></div>
         <div class="tl-item">
           <div class="tl-dot"></div>
@@ -1852,6 +2119,28 @@
 
   <!-- ==================== TAB 3: 美食 ==================== -->
   <section id="tab-food" class="tab-panel">
+    <!-- Ukiyo-e Food Banner Illustration: Blue-and-White Sometsuke Noodle Bowl + Steam + Chopsticks -->
+    <div class="scene-banner" style="margin:0 0 14px" aria-hidden="true">
+      <span class="scene-tag">信州味覺圖鑑</span>
+      <span class="scene-seal">食事</span>
+      <svg viewBox="0 0 640 112" preserveAspectRatio="xMidYMid slice">
+        <g transform="translate(260, 44)">
+          <!-- Sometsuke Blue-and-White Porcelain Bowl -->
+          <path d="M10 18 Q10 56 60 56 Q110 56 110 18 Z" fill="#F5FAFE" stroke="#0B243D" stroke-width="1.8"/>
+          <path d="M16 28 Q60 34 104 28" fill="none" stroke="#184E77" stroke-width="3"/>
+          <path d="M22 40 Q60 45 98 40" fill="none" stroke="#489AC4" stroke-width="1.8" stroke-dasharray="4 3"/>
+          <rect x="44" y="54" width="32" height="7" fill="#184E77"/>
+          <!-- Chopsticks -->
+          <line x1="78" y1="8" x2="155" y2="-4" stroke="#C23A2B" stroke-width="3" stroke-linecap="round"/>
+          <line x1="82" y1="14" x2="158" y2="5" stroke="#C23A2B" stroke-width="3" stroke-linecap="round"/>
+          <!-- Rising Hot Steam -->
+          <g fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.78" stroke-linecap="round">
+            <path d="M40 8 Q34 -6 42 -18"/><path d="M60 6 Q54 -8 62 -22"/><path d="M80 8 Q74 -6 82 -18"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+
     <div class="section-label">
       <span class="section-num">長野</span>
       <span>長野站＆善光寺周邊（Day 1 / 3 / 4）</span>
@@ -1923,6 +2212,23 @@
 
   <!-- ==================== TAB 4: 旅遊字卡 ==================== -->
   <section id="tab-cards" class="tab-panel">
+    <!-- Ukiyo-e Folding Fan (Sensu) Banner -->
+    <div class="scene-banner" style="margin:0 0 12px" aria-hidden="true">
+      <span class="scene-tag">旅途指差會話帖</span>
+      <span class="scene-seal">十二選</span>
+      <svg viewBox="0 0 640 100" preserveAspectRatio="xMidYMid slice">
+        <g transform="translate(320, 94)">
+          <path d="M-96 -52 A110 110 0 0 1 96 -52 L40 -8 A46 46 0 0 0 -40 -8 Z" fill="#F5FAFE" stroke="#0B243D" stroke-width="1.6"/>
+          <path d="M-78 -42 A90 90 0 0 1 78 -42" fill="none" stroke="#489AC4" stroke-width="2" stroke-dasharray="5 4"/>
+          <circle cx="0" cy="-54" r="10" fill="#C23A2B"/>
+          <g stroke="#184E77" stroke-width="1" stroke-opacity="0.55">
+            <line x1="0" y1="0" x2="-74" y2="-66"/><line x1="0" y1="0" x2="-38" y2="-86"/><line x1="0" y1="0" x2="0" y2="-92"/>
+            <line x1="0" y1="0" x2="38" y2="-86"/><line x1="0" y1="0" x2="74" y2="-66"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+
     <div class="note-box" style="margin-top:0;margin-bottom:12px;">點擊任一張字卡，立即開啟「全螢幕高對比大字模式」直接秀給店員或司機看（全螢幕內亦可單獨再放大字體）！</div>
     <div class="fc-filter" id="fcFilter" role="tablist" aria-label="篩選字卡天數">
       <button class="day-pill active" onclick="filterCards('ALL', this)">全部 (12)</button>
@@ -1937,6 +2243,29 @@
 
   <!-- ==================== TAB 5: 攝影裝備與行前清單 ==================== -->
   <section id="tab-prep" class="tab-panel">
+    <!-- Edo Sekka-monyo (雪華文様) Snowflake Crystal & Camera Illustration Banner -->
+    <div class="scene-banner" style="margin:0 0 14px" aria-hidden="true">
+      <span class="scene-tag">雪華文様 ‧ 攝影手記</span>
+      <span class="scene-seal">裝備</span>
+      <svg viewBox="0 0 640 108" preserveAspectRatio="xMidYMid slice">
+        <!-- Decorative Edo Snowflake Crystals -->
+        <g stroke="#EBF6FD" stroke-width="1.5" stroke-opacity="0.65" fill="none">
+          <g transform="translate(150, 56)"><line x1="-22" y1="0" x2="22" y2="0"/><line x1="0" y1="-22" x2="0" y2="22"/><line x1="-15" y1="-15" x2="15" y2="15"/><line x1="15" y1="-15" x2="-15" y2="15"/><circle cx="0" cy="0" r="6" fill="#184E77"/></g>
+          <g transform="translate(490, 56)"><line x1="-22" y1="0" x2="22" y2="0"/><line x1="0" y1="-22" x2="0" y2="22"/><line x1="-15" y1="-15" x2="15" y2="15"/><line x1="15" y1="-15" x2="-15" y2="15"/><circle cx="0" cy="0" r="6" fill="#184E77"/></g>
+        </g>
+        <!-- Classic Rangefinder Camera Silhouette -->
+        <g transform="translate(274, 28)">
+          <rect x="0" y="14" width="92" height="52" rx="6" fill="#F5FAFE" stroke="#0B243D" stroke-width="2"/>
+          <rect x="0" y="28" width="92" height="32" fill="#123659"/>
+          <rect x="14" y="6" width="22" height="8" rx="2" fill="#EBF6FD" stroke="#0B243D" stroke-width="1.5"/>
+          <circle cx="76" cy="21" r="3.5" fill="#C23A2B"/>
+          <circle cx="46" cy="44" r="19" fill="#0B2239" stroke="#BCE3F7" stroke-width="2.5"/>
+          <circle cx="46" cy="44" r="11" fill="#2A74A6"/>
+          <circle cx="42" cy="40" r="3.5" fill="#FFFFFF" fill-opacity="0.7"/>
+        </g>
+      </svg>
+    </div>
+
     <div class="card">
       <div class="card-title">
         <span class="card-title-left">
@@ -1968,7 +2297,7 @@
   </section>
 </main>
 
-<!-- Bottom Washi Navigation Bar -->
+<!-- Bottom Ukiyo-e Navigation Bar -->
 <nav class="bottom-nav" aria-label="主導覽列">
   <div class="nav-inner">
     <button class="nav-btn active" onclick="switchTab('overview', this)" aria-current="page">
@@ -1997,7 +2326,7 @@
 <!-- Fullscreen Display Modal -->
 <div class="modal-overlay" id="displayModal" role="dialog" aria-modal="true" aria-labelledby="modalTag" onclick="if(event.target===this) closeModal()">
   <div class="modal-top">
-    <span class="badge" id="modalTag" style="background:rgba(246,243,236,0.16);color:#F6F3EC;font-size:0.84rem;padding:6px 12px;">情境</span>
+    <span class="badge" id="modalTag" style="background:rgba(244,249,253,0.16);color:#F4F9FD;border-color:rgba(244,249,253,0.28);font-size:0.84rem;padding:6px 12px;">情境</span>
     <div class="modal-controls">
       <button class="modal-size-btn" onclick="adjustModalFont(-0.2)" aria-label="縮小文字">A-</button>
       <button class="modal-size-btn" onclick="adjustModalFont(0.2)" aria-label="放大文字">A+</button>
@@ -2011,7 +2340,7 @@
     <div class="modal-zh" id="modalZh"></div>
     <div class="modal-speak" id="modalSpeak"></div>
   </div>
-  <div style="text-align:center;font-size:0.82rem;color:#ABA396;font-family:var(--font-serif);letter-spacing:1px;">可將手機直接遞給對方閱讀</div>
+  <div style="text-align:center;font-size:0.82rem;color:#93B5D4;font-family:var(--font-serif);letter-spacing:1px;">可將手機直接遞給對方閱讀</div>
 </div>
 
 <script>
@@ -2148,7 +2477,7 @@ document.addEventListener('keydown', (e) => {
 });
 
 function updateThemeUI(isDark) {
-  document.getElementById('themeText').textContent = isDark ? '雪晝' : '雪夜';
+  document.getElementById('themeText').textContent = isDark ? '雪晝' : '月夜';
   document.getElementById('themeIco').innerHTML = isDark
     ? '<use href="#ico-sun"/>'
     : '<use href="#ico-moon"/>';
